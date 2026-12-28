@@ -3,430 +3,127 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Video Compressor for iPhone — Compress &amp; Reduce Video Size | Kompresso</title>
-<meta name="description" content="Kompresso is the fast, free, 100% offline video compressor for iPhone &amp; iPad. Compress and reduce video file size, convert MP4/HEVC, shrink 4K videos and free up storage in a few taps — no quality loss, no watermark.">
+<title>Video Compressor for iPhone and iPad | Kompresso</title>
+<meta name="description" content="Make iPhone videos smaller in a few taps. Kompresso shows the new size first, sorts videos by size and compresses many at once. Free, no ads, no watermark.">
 <link rel="canonical" href="https://kompresso.app/">
-<meta name="theme-color" content="#f5501e">
-<meta name="apple-mobile-web-app-title" content="Kompresso">
-<meta name="keywords" content="video compressor iphone, compress video iphone, reduce video size iphone, make video smaller, iphone video compressor app, compress video for email, compress video whatsapp, convert video to mp4 iphone, compress 4k video, batch video compressor">
-
-<!-- Open Graph / Twitter -->
+<meta name="robots" content="max-image-preview:large, max-snippet:-1">
+<meta name="apple-itunes-app" content="app-id=6740043017">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#131010">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kompresso">
-<meta property="og:title" content="Video Compressor for iPhone — Compress &amp; Reduce Video Size | Kompresso">
-<meta property="og:description" content="Fast, free, 100% offline video compressor for iPhone &amp; iPad. Shrink 4K &amp; HD videos, convert formats, and free up storage in a few taps.">
+<meta property="og:title" content="Video Compressor for iPhone and iPad | Kompresso">
+<meta property="og:description" content="Make iPhone videos smaller in a few taps. Kompresso shows the new size first, sorts videos by size and compresses many at once. Free, no ads, no watermark.">
 <meta property="og:url" content="https://kompresso.app/">
-<meta property="og:image" content="https://kompresso.app/assets/app-icon.png">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Video Compressor for iPhone — Kompresso">
-<meta name="twitter:description" content="Compress and reduce video file size on iPhone in a few taps. Free, offline, no watermark.">
-<meta name="twitter:image" content="https://kompresso.app/assets/app-icon.png">
-
-<link rel="icon" type="image/png" href="assets/app-icon.png">
-<link rel="apple-touch-icon" href="assets/app-icon.png">
+<meta property="og:image" content="https://kompresso.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/icon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="stylesheet" href="css/styles.css">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Video Compressor - Kompresso",
-  "operatingSystem": "iOS 15.0 or later",
-  "applicationCategory": "MultimediaApplication",
-  "description": "Kompresso is a fast, private, 100% offline video compressor for iPhone and iPad. Compress and reduce video file size, convert MP4/MOV/M4V, switch between H.264 and H.265, shrink 4K videos and free up storage.",
-  "url": "https://kompresso.app/",
-  "downloadUrl": "https://apps.apple.com/app/video-compressor-kompresso/id6740043017",
-  "image": "https://kompresso.app/assets/app-icon.png",
-  "author": { "@type": "Person", "name": "Baris Ulas Cukur" },
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "ratingCount": "200", "bestRating": "5" }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    { "@type": "Question", "name": "Why is my iPhone video file so large?", "acceptedAnswer": { "@type": "Answer", "text": "iPhones record in high resolution and high frame rates — a minute of 4K 60fps video can be over 400 MB. Kompresso lowers the bitrate, resolution or frame rate to shrink the file dramatically while keeping it clear on any screen." } },
-    { "@type": "Question", "name": "How do I make a video small enough to email?", "acceptedAnswer": { "@type": "Answer", "text": "Most email providers cap attachments at 25 MB. Open the video in Kompresso, pick a preset or lower the resolution to 720p, tap Compress, and export a version that fits under the limit." } },
-    { "@type": "Question", "name": "Does compressing a video lower its quality?", "acceptedAnswer": { "@type": "Answer", "text": "Only as much as you choose. Kompresso lets you balance size and quality with a slider and presets, and H.265 (HEVC) keeps quality high at a much smaller size. For most sharing, the difference is invisible." } },
-    { "@type": "Question", "name": "What is the difference between H.264 and H.265 (HEVC)?", "acceptedAnswer": { "@type": "Answer", "text": "H.265/HEVC compresses roughly 50% smaller than H.264 at the same quality, but H.264 plays everywhere. Kompresso lets you pick: HEVC for the smallest files, H.264 for maximum compatibility." } },
-    { "@type": "Question", "name": "Is Kompresso private and safe to use?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Kompresso runs 100% offline. Your videos never leave your device, there is no tracking and no ads." } },
-    { "@type": "Question", "name": "Can I compress many videos at once?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Batch mode lets you select multiple videos, apply one configuration and export them all in a single run." } },
-    { "@type": "Question", "name": "Does Kompresso add a watermark or cost money?", "acceptedAnswer": { "@type": "Answer", "text": "No watermark, ever. Kompresso is free to download on the App Store." } }
-  ]
-}
-</script>
+<link rel="stylesheet" href="css/island.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://kompresso.app/#site","name":"Kompresso","url":"https://kompresso.app/","inLanguage":"en","publisher":{"@id":"https://kompresso.app/#org"}},{"@type":"Organization","@id":"https://kompresso.app/#org","name":"Kompresso","url":"https://kompresso.app/","logo":"https://kompresso.app/assets/icon-512.png","email":"kompresso@barisulas.app","sameAs":["https://apps.apple.com/app/video-compressor-kompresso/id6740043017"]},{"@type":"MobileApplication","@id":"https://kompresso.app/#app","name":"Kompresso","alternateName":"Video Compressor - Kompresso","operatingSystem":"iOS 15.0 or later, iPadOS 15.0 or later","applicationCategory":"MultimediaApplication","url":"https://kompresso.app/","downloadUrl":"https://apps.apple.com/app/video-compressor-kompresso/id6740043017","installUrl":"https://apps.apple.com/app/video-compressor-kompresso/id6740043017","image":"https://kompresso.app/assets/icon-512.png","screenshot":["https://kompresso.app/assets/shot-1.webp","https://kompresso.app/assets/shot-3.webp","https://kompresso.app/assets/shot-4.webp","https://kompresso.app/assets/shot-2.webp","https://kompresso.app/assets/shot-5.webp","https://kompresso.app/assets/shot-6.webp"],"description":"A video compressor for iPhone and iPad that shows the new size before it starts, sorts videos by file size and compresses many at once, on the device.","featureList":["Presets for high, medium and low quality","Bitrate, resolution, frame rate, format and codec settings","H.265 (HEVC) and H.264","MP4, MOV and M4V","Batch compression","Sort videos by file size","Background processing on iOS 26 (Kompresso+)","Works offline"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Baris Ulas Cukur","url":"https://apps.apple.com/developer/baris-ulas-cukur/id1579769539"},"publisher":{"@id":"https://kompresso.app/#org"},"sameAs":["https://apps.apple.com/app/video-compressor-kompresso/id6740043017"],"subjectOf":{"@type":"Article","headline":"This Free iPhone App Is an Easy Way to Compress Videos Offline","url":"https://lifehacker.com/tech/this-free-iphone-app-easy-way-compress-videos-offline","publisher":{"@type":"Organization","name":"Lifehacker"}}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I compress a video on iPhone?","acceptedAnswer":{"@type":"Answer","text":"Open Kompresso, choose the video, pick High, Medium or Low, and tap Compress. The new size is shown before you start. Step by step"}},{"@type":"Question","name":"How much smaller will my video get?","acceptedAnswer":{"@type":"Answer","text":"With High about 26%, in the same resolution. With Medium, which scales to 720p, a minute of 4K at 60 fps goes from about 400 MB to 34 MB. Work it out for your video"}},{"@type":"Question","name":"Will I see a difference in quality?","acceptedAnswer":{"@type":"Answer","text":"With High, hardly. Medium and Low reduce the resolution, which shows more on a TV than on a phone. How to keep the quality"}},{"@type":"Question","name":"Is Kompresso free?","acceptedAnswer":{"@type":"Answer","text":"Yes, with a number of free compressions every day, and without ads or a watermark. Kompresso+ removes the limits and adds background processing and the faster FastTrack Engine. It’s available as a subscription or a one-time purchase."}},{"@type":"Question","name":"Are my videos uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. They’re compressed on your iPhone or iPad, so it works offline too."}},{"@type":"Question","name":"Does the compressed video keep its date?","acceptedAnswer":{"@type":"Answer","text":"Yes. The recording date and other details are carried over, so it stays in its place in your library. That’s on by default, as Preserve Metadata in Settings."}},{"@type":"Question","name":"Can I compress several videos at once?","acceptedAnswer":{"@type":"Answer","text":"Yes, with one setting for all or a different one for each. Compress many at once"}},{"@type":"Question","name":"Which iPhones and iPads does it work on?","acceptedAnswer":{"@type":"Answer","text":"Every iPhone and iPad with iOS 15 or iPadOS 15 or later. Background processing needs version 26."}}]}]}</script>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
-
 <header class="site-header">
   <div class="wrap nav">
-    <a class="brand" href="/"><img src="assets/app-icon.png" alt="Kompresso app icon" width="34" height="34"> Kompresso</a>
+    <a class="brand" href="./"><img src="assets/icon-64.png" alt="" width="34" height="34"> Kompresso</a>
     <nav class="nav-links" aria-label="Primary">
-      <a class="nav-link" href="#features">Features</a>
-      <a class="nav-link" href="#how">How it works</a>
-      <a class="nav-link" href="#guides">Guides</a>
-      <a class="nav-link" href="#faq">FAQ</a>
+      <a class="nav-link" href="./#features">Features</a>
+      <a class="nav-link" href="video-size-calculator.html">Calculator</a>
+      <a class="nav-link" href="guides/">Guides</a>
+      <a class="nav-link" href="./#faq">FAQ</a>
       <a class="btn btn-primary" href="https://apps.apple.com/app/video-compressor-kompresso/id6740043017">Download</a>
     </nav>
   </div>
 </header>
-
 <main id="main">
-
-<!-- HERO -->
 <section class="hero" aria-labelledby="hero-h">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <span class="eyebrow">Free · Offline · No watermark</span>
       <h1 id="hero-h">The fast <span>video compressor</span> for iPhone</h1>
-      <p class="lead">Compress and reduce video file size in a few taps. Shrink 4K and HD videos, convert MP4, MOV and HEVC, and free up storage — all on-device, with no quality loss you can see.</p>
-      <div class="hero-cta">
-        <a class="appstore-badge" href="https://apps.apple.com/app/video-compressor-kompresso/id6740043017" aria-label="Download Kompresso on the App Store">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.543 12.735c-.024-2.29 1.87-3.39 1.955-3.443-1.066-1.558-2.724-1.771-3.312-1.795-1.41-.143-2.752.83-3.467.83-.714 0-1.816-.81-2.988-.787-1.537.023-2.955.894-3.746 2.27-1.597 2.767-.409 6.863 1.146 9.11.76 1.099 1.666 2.334 2.853 2.29 1.145-.046 1.577-.741 2.96-.741 1.383 0 1.772.741 2.983.718 1.232-.024 2.014-1.12 2.768-2.225.872-1.276 1.23-2.51 1.252-2.573-.027-.013-2.404-.922-2.428-3.657-.02-2.286 1.868-3.383 1.955-3.443zM15.283 5.813c.632-.767 1.058-1.834.942-2.895-.91.037-2.013.606-2.666 1.372-.586.68-1.098 1.765-.96 2.807 1.016.079 2.052-.517 2.684-1.284z"/></svg>
-          <span><span class="ab-small">Download on the</span><span class="ab-big">App Store</span></span>
-        </a>
-        <a class="btn btn-ghost" href="#how">See how it works</a>
-      </div>
-      <div class="hero-proof">
-        <span><span class="stars" aria-hidden="true">★★★★★<span class="stars-fill">★★★★★</span></span> 4.8 average rating (worldwide)</span>
-        <span>·</span>
-        <span>50K+ users</span>
-        <span>·</span>
-        <span>iPhone &amp; iPad</span>
-      </div>
+      <p class="lead">Turn a 400 MB video into 34 MB in a few taps. See the new size before you start, share it anywhere, and get your storage back.</p>
+      <div class="hero-cta"><a class="appstore-badge" href="https://apps.apple.com/app/video-compressor-kompresso/id6740043017" aria-label="Download Kompresso on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.543 12.735c-.024-2.29 1.87-3.39 1.955-3.443-1.066-1.558-2.724-1.771-3.312-1.795-1.41-.143-2.752.83-3.467.83-.714 0-1.816-.81-2.988-.787-1.537.023-2.955.894-3.746 2.27-1.597 2.767-.409 6.863 1.146 9.11.76 1.099 1.666 2.334 2.853 2.29 1.145-.046 1.577-.741 2.96-.741 1.383 0 1.772.741 2.983.718 1.232-.024 2.014-1.12 2.768-2.225.872-1.276 1.23-2.51 1.252-2.573-.027-.013-2.404-.922-2.428-3.657-.02-2.286 1.868-3.383 1.955-3.443zM15.283 5.813c.632-.767 1.058-1.834.942-2.895-.91.037-2.013.606-2.666 1.372-.586.68-1.098 1.765-.96 2.807 1.016.079 2.052-.517 2.684-1.284z"/></svg><span><span class="ab-small">Download on the</span><span class="ab-big">App Store</span></span></a><a class="btn btn-ghost" href="video-size-calculator.html">Calculate your size</a></div>
+      <p class="hero-proof"><span><span class="stars" aria-hidden="true">★★★★★<span class="stars-fill">★★★★★</span></span> 4.7 from about 400 App Store ratings</span><span>No ads, no watermark</span></p>
+      <p class="press"><a href="https://lifehacker.com/tech/this-free-iphone-app-easy-way-compress-videos-offline"><strong>Lifehacker</strong> “This Free iPhone App Is an Easy Way to Compress Videos Offline”</a><a href="https://www.reddit.com/r/apple/comments/1jnc5hs/i_built_a_highly_optimized_video_compressor_for/"><strong>Reddit</strong> 1,800 upvotes on r/apple</a></p>
     </div>
-    <div class="hero-media">
-      <picture>
-        <source srcset="assets/phone_mockup_dark.PNG" media="(prefers-color-scheme: dark)">
-        <img class="hero-phone" src="assets/phone_mockup_light.PNG" alt="Kompresso app on iPhone" width="1600" height="3000" fetchpriority="high">
-      </picture>
-    </div>
+    <div class="hero-media"><picture>
+      <source srcset="assets/hero-dark-440.webp 440w, assets/hero-dark-880.webp 880w" sizes="(max-width: 860px) 300px, 440px" media="(prefers-color-scheme: dark)" type="image/webp">
+      <img class="hero-phone" src="assets/hero-light-880.webp" srcset="assets/hero-light-440.webp 440w, assets/hero-light-880.webp 880w" sizes="(max-width: 860px) 300px, 440px" alt="Kompresso on iPhone: a video compressed to 6.6 MB, 71.5 MB smaller than before" width="880" height="1650" fetchpriority="high">
+    </picture></div>
   </div>
 </section>
-
-<!-- STATS -->
-<section class="stats" aria-label="At a glance">
-  <div class="wrap stats-grid">
-    <div class="stat"><div class="num">up to 90%</div><div class="lbl">smaller file size</div></div>
-    <div class="stat"><div class="num">4K → HD</div><div class="lbl">resolution scaling</div></div>
-    <div class="stat"><div class="num">100%</div><div class="lbl">offline &amp; private</div></div>
-    <div class="stat"><div class="num">Free</div><div class="lbl">no watermark, no ads</div></div>
+<section class="shots" id="sizes" aria-labelledby="sizes-h"><div class="wrap narrow">
+  <h2 id="sizes-h">How small will your video get?</h2>
+  <p class="lead">Choose how it was recorded and how long it is.</p>
+  <form class="calc" data-calc data-audio="0.96" data-slider="0.74" data-limits='[["Discord", 20], ["Email", 18], ["WhatsApp", 64]]'>
+<div class="calc-in">
+<label>Recorded in<select name="source"><option value="1080,60">1080p at 30 fps</option><option value="1080,90">1080p at 60 fps</option><option value="2160,135">4K at 24 fps</option><option value="2160,170" selected>4K at 30 fps</option><option value="2160,400">4K at 60 fps</option></select></label>
+<label>Minutes<input name="min" type="number" inputmode="numeric" min="0" max="600" value="1"></label>
+<label>Seconds<input name="sec" type="number" inputmode="numeric" min="0" max="59" value="0"></label>
+</div>
+<p class="calc-now" aria-live="polite">Original: <strong data-now>170 MB</strong></p>
+<div class="calc-out" data-out><div class="calc-row"><div class="calc-name"><strong>High</strong><span>same resolution</span></div><div class="calc-bar"><i style="width:74%"></i></div><div class="calc-size"><strong>126 MB</strong><span>26% smaller</span></div></div><div class="calc-row"><div class="calc-name"><strong>Full HD</strong><span>1080p, in Advanced</span></div><div class="calc-bar"><i style="width:19%"></i></div><div class="calc-size"><strong>32 MB</strong><span>81% smaller</span></div></div><div class="calc-row"><div class="calc-name"><strong>Medium</strong><span>720p</span></div><div class="calc-bar"><i style="width:9%"></i></div><div class="calc-size"><strong>15 MB</strong><span>91% smaller</span></div></div><div class="calc-row"><div class="calc-name"><strong>Low</strong><span>480p</span></div><div class="calc-bar"><i style="width:4%"></i></div><div class="calc-size"><strong>7 MB</strong><span>96% smaller</span></div></div></div>
+</form>
+  <p class="muted small">Approximate, by Kompresso’s own rule. <a href="video-size-calculator.html">More about the numbers</a></p>
+</div></section>
+<section id="features" aria-labelledby="feat-h"><div class="wrap">
+  <h2 id="feat-h" class="center">Simple to use, with everything you need</h2>
+  <div class="grid cols-3 features"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5m0 14h16M8 15v-3m4 3V9m4 6V6"/></svg></div><h3>Know the size first</h3><p>Every preset shows the new size and how much you save before you start.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h11M4 18h6"/></svg></div><h3>Find what takes up space</h3><p>Sort your videos by file size and begin with the largest. <a href="guides/find-largest-videos-on-iphone.html">How it works</a></p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="12" height="13" rx="2"/><path d="M8 4h11a2 2 0 0 1 2 2v11"/></svg></div><h3>Many at once</h3><p>Drag across your library to select, then compress it all in one go.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4v16M12 4v16M19 4v16M3 9h4M10 15h4M17 8h4"/></svg></div><h3>Full control when you want it</h3><p>Bitrate, resolution, frame rate, MP4, MOV or M4V, H.265 or H.264.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div><h3>Stays on your device</h3><p>Your iPhone does the work. Nothing is uploaded, and it works offline.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Fast</h3><p>It uses the video hardware in your iPhone, with sharper scaling than the system’s.</p></div></div>
+</div></section>
+<section class="shots" aria-labelledby="bg-h"><div class="wrap bg-grid">
+  <div><h2 id="bg-h">Start it, then do something else</h2>
+  <p class="lead">With Kompresso+ on iOS 26, your videos keep compressing while you use other apps. The progress stays in the Dynamic Island and on the Lock Screen.</p>
+  <p><a href="guides/compress-video-in-background-iphone.html">How background processing works</a></p></div>
+  <div class="phone-top" role="img" aria-label="Kompresso compressing a video in the Dynamic Island: large at first, small while other apps are used, then a checkmark when it’s done"><div class="stage" aria-hidden="true">
+<div class="apps"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="edge"></div>
+<div class="bar time"><span>09:41</span></div>
+<svg class="bar cell" viewBox="0 0 58 36.5" fill="currentColor"><rect y="24" width="9.6" height="12.5" rx="2.7"/><rect x="16" y="17" width="9.6" height="19.5" rx="2.7"/><rect x="32" y="8.500" width="9.6" height="28" rx="2.7"/><rect x="48" width="9.6" height="36.5" rx="2.7"/></svg>
+<svg class="bar wifi" viewBox="0 0 51.75 38" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="7.5" d="M3.75 13A31.100 31.100 0 0 1 48 13M12.700 22A19.800 19.800 0 0 1 39.050 22"/><path stroke-width="4.200" fill="currentColor" d="M20.900 30.100Q25.900 27.600 30.900 30.100L25.900 35.300Z"/></svg>
+<svg class="bar battery" viewBox="0 0 80 37.5" fill="currentColor"><rect width="71.5" height="37.5" rx="11.500"/><path d="M73.500 10.700c3.700 1.200 6.200 4.300 6.200 8.050s-2.500 6.850-6.200 8.050z"/></svg>
+<div class="island"><div class="large"><img src="assets/icon-180.png" alt="" width="38" height="38"><div><strong>Kompresso</strong><span>Compressing video...</span></div><span class="ring"><svg viewBox="0 0 46.8 46.8"><circle class="track" cx="23.4" cy="23.4" r="21"/><circle class="run" cx="23.4" cy="23.4" r="21" pathLength="100"/></svg><svg class="stop" viewBox="0 0 46.8 46.8"><rect x="15.3" y="15.3" width="16.2" height="16.2" rx="4.2"/></svg><svg class="tick" viewBox="0 0 46.8 46.8"><path pathLength="100" d="M14.07 24.4L19 30.050Q20.450 31.800 21.650 30L32 15.310"/></svg></span></div>
+<img class="mini" src="assets/icon-64.png" alt="" width="22" height="22"><span class="ring mini"><svg viewBox="0 0 46.8 46.8"><circle class="track" cx="23.4" cy="23.4" r="20.6"/><circle class="run" cx="23.4" cy="23.4" r="20.6" pathLength="100"/></svg><svg class="tick" viewBox="0 0 46.8 46.8"><path pathLength="100" d="M14.360 24.570L19.300 30Q20.750 31.700 21.950 29.900L32 15.500"/></svg></span></div>
+</div></div>
+</div></section>
+<section id="how" aria-labelledby="how-h"><div class="wrap">
+  <h2 id="how-h" class="center">Compress a video in three steps</h2>
+  <div class="steps">
+    <div class="step"><h3>Choose your video</h3><p>Pick one from Photos, or several at once.</p></div>
+    <div class="step"><h3>Pick a preset</h3><p>High keeps the resolution, Medium scales to 720p, Low to 480p.</p></div>
+    <div class="step"><h3>Compress and share</h3><p>Save it to Photos or send it on. Delete the original if you want the space.</p></div>
   </div>
-</section>
-
-<!-- FEATURES -->
-<section id="features" aria-labelledby="feat-h">
-  <div class="wrap">
-    <div class="center" style="max-width:640px;margin:0 auto 40px">
-      <span class="eyebrow">Why Kompresso</span>
-      <h2 id="feat-h">Everything you need to shrink a video</h2>
-      <p class="lead">Built natively for iOS with Apple's hardware-accelerated encoders — like HandBrake, but in your pocket and blazing fast.</p>
-    </div>
-    <div class="grid cols-3">
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg></div>
-        <h3>Hardware-fast</h3>
-        <p>Uses Apple's native video engine for lightning-fast compression with minimal battery drain — no slow third-party encoders.</p>
-      </div>
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></div>
-        <h3>Reduce size, keep quality</h3>
-        <p>A simple slider balances file size and quality. Cut 4K clips down to a fraction of their size with no visible loss.</p>
-      </div>
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div>
-        <h3>Pro controls</h3>
-        <p>Fine-tune bitrate, resolution (720p / 1080p / 4K), frame rate, format (MP4 / MOV / M4V) and codec (H.264 / H.265).</p>
-      </div>
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="14" height="14" rx="2"/><path d="M7 8h6M7 12h4"/><rect x="9" y="10" width="12" height="10" rx="2" fill="var(--bg-card)"/></svg></div>
-        <h3>Batch compression</h3>
-        <p>Select multiple videos, apply one configuration and export them all at once. Perfect for clearing out your camera roll.</p>
-      </div>
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
-        <h3>100% offline &amp; private</h3>
-        <p>Your videos never leave your device. No uploads, no cloud, no tracking, no ads — ever.</p>
-      </div>
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H4z"/><path d="M8 20h8M12 16v4"/><path d="m9 10 2 2 4-4"/></svg></div>
-        <h3>Convert formats &amp; codecs</h3>
-        <p>Turn HEVC into H.264 for compatibility, or export MP4/MOV — so your video plays anywhere you send it.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SCREENSHOTS -->
-<section id="screenshots" class="shots" aria-labelledby="shots-h">
-  <div class="wrap">
-    <div class="center" style="max-width:620px;margin:0 auto 26px">
-      <span class="eyebrow">Take a look</span>
-      <h2 id="shots-h">Simple on the surface, powerful underneath</h2>
-      <p class="lead">One-tap presets for speed, advanced controls when you want them.</p>
-    </div>
-  </div>
-  <div class="wrap">
-    <div class="shot-scroll">
-      <figure class="shot"><img src="assets/screenshot-1.png" alt="Configuration screen compressing a 515 MB iPhone video down to 43 MB, 91% smaller" width="244" height="528" loading="lazy"></figure>
-      <figure class="shot"><img src="assets/screenshot-3.png" alt="Dynamic High, Medium and Low quality presets for quick video compression on iPhone" width="244" height="528" loading="lazy"></figure>
-      <figure class="shot"><img src="assets/screenshot-4.png" alt="Pro controls: bitrate, H.265/H.264 encoding, resolution, FPS and MP4/MOV format on iPhone" width="244" height="528" loading="lazy"></figure>
-      <figure class="shot"><img src="assets/screenshot-2.png" alt="Video compression completed, file now 466.9 MB smaller, with Save to Photos and Share options" width="244" height="528" loading="lazy"></figure>
-      <figure class="shot"><img src="assets/screenshot-5.png" alt="Batch mode configuring 13 videos at once for compression on iPhone" width="244" height="528" loading="lazy"></figure>
-      <figure class="shot"><img src="assets/screenshot-6.png" alt="Exporting multiple compressed videos at once in Kompresso batch mode" width="244" height="528" loading="lazy"></figure>
-    </div>
-  </div>
-</section>
-
-<!-- HOW IT WORKS -->
-<section id="how" aria-labelledby="how-h">
-  <div class="wrap">
-    <div class="center" style="max-width:620px;margin:0 auto 44px">
-      <span class="eyebrow">How it works</span>
-      <h2 id="how-h">Compress a video in three taps</h2>
-      <p class="lead">No sign-up, no learning curve. From full-size to shareable in under a minute.</p>
-    </div>
-    <div class="steps">
-      <div class="step">
-        <h3>Pick your video</h3>
-        <p>Open Kompresso and select any clip from your library — or several at once for batch compression.</p>
-      </div>
-      <div class="step">
-        <h3>Choose a preset</h3>
-        <p>Tap High, Medium or Low for instant results, or open Advanced to set bitrate, resolution, FPS, format and codec yourself.</p>
-      </div>
-      <div class="step">
-        <h3>Compress &amp; save</h3>
-        <p>Hit Compress. Watch the size drop, then save to Photos or share straight to email, WhatsApp, Discord and more.</p>
-      </div>
-    </div>
-    <div class="center" style="margin-top:40px">
-      <a class="appstore-badge" href="https://apps.apple.com/app/video-compressor-kompresso/id6740043017" aria-label="Download Kompresso on the App Store">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.543 12.735c-.024-2.29 1.87-3.39 1.955-3.443-1.066-1.558-2.724-1.771-3.312-1.795-1.41-.143-2.752.83-3.467.83-.714 0-1.816-.81-2.988-.787-1.537.023-2.955.894-3.746 2.27-1.597 2.767-.409 6.863 1.146 9.11.76 1.099 1.666 2.334 2.853 2.29 1.145-.046 1.577-.741 2.96-.741 1.383 0 1.772.741 2.983.718 1.232-.024 2.014-1.12 2.768-2.225.872-1.276 1.23-2.51 1.252-2.573-.027-.013-2.404-.922-2.428-3.657-.02-2.286 1.868-3.383 1.955-3.443zM15.283 5.813c.632-.767 1.058-1.834.942-2.895-.91.037-2.013.606-2.666 1.372-.586.68-1.098 1.765-.96 2.807 1.016.079 2.052-.517 2.684-1.284z"/></svg>
-        <span><span class="ab-small">Download on the</span><span class="ab-big">App Store</span></span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- GUIDES -->
-<section id="guides" class="shots" aria-labelledby="guides-h">
-  <div class="wrap">
-    <div class="center" style="max-width:640px;margin:0 auto 40px">
-      <span class="eyebrow">Guides</span>
-      <h2 id="guides-h">How to compress video on iPhone — step-by-step guides</h2>
-      <p class="lead">Answers to the exact task you're trying to do, plus how to get it done in Kompresso.</p>
-    </div>
-    <div class="grid cols-3">
-      <a class="guide-card" href="guides/how-to-compress-a-video-on-iphone.html">
-        <span class="tag">Start here</span>
-        <h3>How to compress a video on iPhone</h3>
-        <p>The complete 2026 guide to shrinking any video on your iPhone or iPad.</p>
-        <span class="go">Read guide →</span>
-      </a>
-      <a class="guide-card" href="guides/compress-video-for-email-iphone.html">
-        <span class="tag">Email</span>
-        <h3>Compress a video for email</h3>
-        <p>Get any clip under the 25 MB attachment limit and send it in seconds.</p>
-        <span class="go">Read guide →</span>
-      </a>
-      <a class="guide-card" href="guides/compress-video-for-whatsapp-iphone.html">
-        <span class="tag">WhatsApp</span>
-        <h3>Compress a video for WhatsApp</h3>
-        <p>Beat WhatsApp's 16 MB limit and send longer videos without quality drops.</p>
-        <span class="go">Read guide →</span>
-      </a>
-      <a class="guide-card" href="guides/how-to-send-a-large-video-from-iphone.html">
-        <span class="tag">Sharing</span>
-        <h3>Send a large video from iPhone</h3>
-        <p>Video too big to text or email? Shrink it so it actually sends.</p>
-        <span class="go">Read guide →</span>
-      </a>
-      <a class="guide-card" href="guides/convert-video-to-mp4-iphone.html">
-        <span class="tag">Convert</span>
-        <h3>Convert a video to MP4 (HEVC → H.264)</h3>
-        <p>Fix videos that won't play by converting HEVC to universal H.264 MP4.</p>
-        <span class="go">Read guide →</span>
-      </a>
-      <a class="guide-card" href="guides/compress-4k-video-on-iphone.html">
-        <span class="tag">4K</span>
-        <h3>Compress 4K video on iPhone</h3>
-        <p>Tame massive 4K clips down to a share-friendly size the smart way.</p>
-        <span class="go">Read guide →</span>
-      </a>
-      <a class="guide-card" href="guides/reduce-video-file-size-without-losing-quality.html">
-        <span class="tag">Quality</span>
-        <h3>Reduce file size without losing quality</h3>
-        <p>The settings that shrink a video while keeping it looking sharp.</p>
-        <span class="go">Read guide →</span>
-      </a>
-      <a class="guide-card" href="guides/compress-video-for-discord-iphone.html">
-        <span class="tag">Discord</span>
-        <h3>Compress a video for Discord</h3>
-        <p>Get under Discord's upload limit without paying for Nitro.</p>
-        <span class="go">Read guide →</span>
-      </a>
-      <a class="guide-card" href="guides/free-up-iphone-storage-compress-videos.html">
-        <span class="tag">Storage</span>
-        <h3>Free up iPhone storage with videos</h3>
-        <p>Reclaim gigabytes by compressing the videos filling up your phone.</p>
-        <span class="go">Read guide →</span>
-      </a>
-      <a class="guide-card" href="guides/batch-compress-videos-on-iphone.html">
-        <span class="tag">Batch</span>
-        <h3>Batch compress multiple videos</h3>
-        <p>Compress your whole camera roll in one run with batch mode.</p>
-        <span class="go">Read guide →</span>
-      </a>
-      <a class="guide-card" href="guides/imessage-video-size-limit-iphone.html">
-        <span class="tag">iMessage</span>
-        <h3>iMessage video size & length limit</h3>
-        <p>Why videos fail to send on iMessage, and how to fix it.</p>
-        <span class="go">Read guide →</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section id="faq" aria-labelledby="faq-h">
-  <div class="wrap">
-    <div class="center" style="max-width:620px;margin:0 auto 36px">
-      <span class="eyebrow">FAQ</span>
-      <h2 id="faq-h">Video compression questions, answered</h2>
-    </div>
-    <div class="faq-list">
-      <details class="faq">
-        <summary>Why is my iPhone video file so large?</summary>
-        <div class="faq-body">
-          <p>iPhones record at high resolutions and frame rates — a single minute of 4K 60fps footage can top 400 MB. The fix is to lower the bitrate, resolution or frame rate, which shrinks the file dramatically while it still looks great on a phone screen.</p>
-          <p><a href="guides/free-up-iphone-storage-compress-videos.html">Learn more: free up iPhone storage by compressing videos →</a></p>
-        </div>
-      </details>
-      <details class="faq">
-        <summary>How do I make a video small enough to email?</summary>
-        <div class="faq-body">
-          <p>Most email services cap attachments at around 25 MB. Open the clip in Kompresso, choose a preset or drop the resolution to 720p, tap Compress, and export a version that slips under the limit.</p>
-          <p><a href="guides/compress-video-for-email-iphone.html">Learn more: how to compress a video for email on iPhone →</a></p>
-        </div>
-      </details>
-      <details class="faq">
-        <summary>What is the maximum video size for WhatsApp and iMessage?</summary>
-        <div class="faq-body">
-          <p>WhatsApp limits videos to about 16 MB when sent as media (up to 64 MB as a document). iMessage has no fixed number, but sends get unreliable past roughly 100 MB, and MMS fallback is stricter still. Compressing first is the reliable way to make sure your video actually sends.</p>
-          <p><a href="guides/compress-video-for-whatsapp-iphone.html">Learn more: compress a video for WhatsApp →</a> · <a href="guides/imessage-video-size-limit-iphone.html">iMessage video size limit →</a></p>
-        </div>
-      </details>
-      <details class="faq">
-        <summary>Does compressing a video lower its quality?</summary>
-        <div class="faq-body">
-          <p>Only as much as you allow. Kompresso balances size and quality with a slider and presets, and the H.265 (HEVC) codec keeps quality high at a far smaller size. For messaging and social, the difference is usually invisible.</p>
-          <p><a href="guides/reduce-video-file-size-without-losing-quality.html">Learn more: reduce file size without losing quality →</a></p>
-        </div>
-      </details>
-      <details class="faq">
-        <summary>What is the difference between H.264 and H.265 (HEVC)?</summary>
-        <div class="faq-body">
-          <p>H.265/HEVC compresses roughly 50% smaller than H.264 at the same quality, but H.264 plays on virtually every device and app. Kompresso lets you pick — HEVC for the smallest files, H.264 for maximum compatibility.</p>
-          <p><a href="guides/convert-video-to-mp4-iphone.html">Learn more: convert HEVC to H.264 MP4 →</a></p>
-        </div>
-      </details>
-      <details class="faq">
-        <summary>Can I compress a 4K video without losing quality?</summary>
-        <div class="faq-body">
-          <p>Yes. Keep 4K resolution and lower the bitrate for a smaller file at full sharpness, or scale to 1080p for an even smaller size that still looks crisp on any screen.</p>
-          <p><a href="guides/compress-4k-video-on-iphone.html">Learn more: compress 4K video on iPhone →</a></p>
-        </div>
-      </details>
-      <details class="faq">
-        <summary>Is Kompresso private and safe to use?</summary>
-        <div class="faq-body">
-          <p>Completely. Kompresso runs 100% offline — your videos never leave your iPhone. There's no cloud upload, no tracking and no ads.</p>
-          <p><a href="#features">Learn more about privacy features →</a></p>
-        </div>
-      </details>
-      <details class="faq">
-        <summary>Can I compress many videos at once?</summary>
-        <div class="faq-body">
-          <p>Yes. Batch mode lets you select multiple videos, apply a single configuration and export them all in one run — ideal for clearing space fast.</p>
-          <p><a href="guides/batch-compress-videos-on-iphone.html">Learn more: batch compress multiple videos →</a></p>
-        </div>
-      </details>
-      <details class="faq">
-        <summary>Does Kompresso add a watermark or cost money?</summary>
-        <div class="faq-body">
-          <p>No watermark, ever, and it's free to download on the App Store. No ads, no forced sign-up.</p>
-          <p><a href="https://apps.apple.com/app/video-compressor-kompresso/id6740043017">Learn more: get Kompresso on the App Store →</a></p>
-        </div>
-      </details>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section aria-labelledby="cta-h">
-  <div class="wrap">
-    <div class="cta-band">
-      <h2 id="cta-h">Shrink your first video today</h2>
-      <p>Join thousands of iPhone and iPad users compressing, converting and reclaiming storage with Kompresso — free, offline and watermark-free.</p>
-      <div style="margin-top:24px;display:flex;justify-content:center">
-        <a class="appstore-badge" href="https://apps.apple.com/app/video-compressor-kompresso/id6740043017" aria-label="Download Kompresso on the App Store">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.543 12.735c-.024-2.29 1.87-3.39 1.955-3.443-1.066-1.558-2.724-1.771-3.312-1.795-1.41-.143-2.752.83-3.467.83-.714 0-1.816-.81-2.988-.787-1.537.023-2.955.894-3.746 2.27-1.597 2.767-.409 6.863 1.146 9.11.76 1.099 1.666 2.334 2.853 2.29 1.145-.046 1.577-.741 2.96-.741 1.383 0 1.772.741 2.983.718 1.232-.024 2.014-1.12 2.768-2.225.872-1.276 1.23-2.51 1.252-2.573-.027-.013-2.404-.922-2.428-3.657-.02-2.286 1.868-3.383 1.955-3.443zM15.283 5.813c.632-.767 1.058-1.834.942-2.895-.91.037-2.013.606-2.666 1.372-.586.68-1.098 1.765-.96 2.807 1.016.079 2.052-.517 2.684-1.284z"/></svg>
-          <span><span class="ab-small">Download on the</span><span class="ab-big">App Store</span></span>
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
+</div></section>
+<section id="screenshots" class="shots" aria-labelledby="shots-h"><div class="wrap"><h2 id="shots-h" class="center">A look inside</h2>
+  <div class="shot-scroll" tabindex="0" role="region" aria-label="Screenshots"><figure class="shot"><img src="assets/shot-1.webp" alt="Kompresso’s settings for a 515 MB iPhone video, which will be 43 MB after compressing, 91% smaller" width="488" height="1056" loading="lazy"></figure><figure class="shot"><img src="assets/shot-3.webp" alt="The presets in Kompresso: High, Medium and Low Quality" width="488" height="1056" loading="lazy"></figure><figure class="shot"><img src="assets/shot-4.webp" alt="Advanced options: compression slider, H.265 or H.264, and resolution from 720p to 4K" width="488" height="1056" loading="lazy"></figure><figure class="shot"><img src="assets/shot-2.webp" alt="A finished compression: the video is 466.9 MB smaller, with buttons to share it or save it to Photos" width="488" height="1056" loading="lazy"></figure><figure class="shot"><img src="assets/shot-5.webp" alt="Thirteen videos set up at once with one preset" width="488" height="1056" loading="lazy"></figure><figure class="shot"><img src="assets/shot-6.webp" alt="Several videos being compressed one after another" width="488" height="1056" loading="lazy"></figure></div>
+</div></section>
+<section id="guides" aria-labelledby="guides-h"><div class="wrap"><h2 id="guides-h" class="center">Guides</h2>
+  <div class="grid cols-3"><a class="guide-card" href="guides/how-to-compress-a-video-on-iphone.html"><span class="tag">Start here</span><h3>Compress a video on iPhone</h3><p>The whole process in three steps, with real sizes for each preset.</p></a><a class="guide-card" href="guides/video-size-limits.html"><span class="tag">Reference</span><h3>Video size limits by app</h3><p>WhatsApp, Discord, Gmail, iCloud Mail and Telegram in one table, with sources.</p></a><a class="guide-card" href="guides/find-largest-videos-on-iphone.html"><span class="tag">Storage</span><h3>Find your largest videos</h3><p>Sort your videos by file size and start with the ones that matter.</p></a><a class="guide-card" href="guides/compress-video-for-whatsapp-iphone.html"><span class="tag">WhatsApp</span><h3>Compress for WhatsApp</h3><p>The real limit is 64 to 100 MB. See how many minutes fit.</p></a><a class="guide-card" href="guides/compress-video-for-discord-iphone.html"><span class="tag">Discord</span><h3>Compress for Discord</h3><p>The free limit is now 20 MB. How to fit under it without Nitro.</p></a><a class="guide-card" href="guides/compress-video-for-email-iphone.html"><span class="tag">Email</span><h3>Compress for email</h3><p>Why to aim for 18 MB when the limit says 25 MB.</p></a><a class="guide-card" href="guides/free-up-iphone-storage-compress-videos.html"><span class="tag">Storage</span><h3>Free up storage</h3><p>Get gigabytes back and keep every video.</p></a><a class="guide-card" href="guides/compress-4k-video-on-iphone.html"><span class="tag">4K</span><h3>Compress 4K video</h3><p>Keep 4K or scale it down? What each choice saves.</p></a><a class="guide-card" href="guides/iphone-video-size-per-minute.html"><span class="tag">Reference</span><h3>iPhone video size per minute</h3><p>How much space 4K and 1080p take, per minute and per hour.</p></a></div>
+  <p class="center more"><a class="btn btn-ghost" href="guides/">All guides</a></p>
+</div></section>
+<section id="faq" class="shots" aria-labelledby="faq-h"><div class="wrap"><h2 id="faq-h" class="center">Questions and answers</h2><div class="faq-list"><details class="faq"><summary>How do I compress a video on iPhone?</summary><div class="faq-body"><p>Open Kompresso, choose the video, pick High, Medium or Low, and tap Compress. The new size is shown before you start. <a href="guides/how-to-compress-a-video-on-iphone.html">Step by step</a></p></div></details><details class="faq"><summary>How much smaller will my video get?</summary><div class="faq-body"><p>With High about 26%, in the same resolution. With Medium, which scales to 720p, a minute of 4K at 60 fps goes from about 400 MB to 34 MB. <a href="video-size-calculator.html">Work it out for your video</a></p></div></details><details class="faq"><summary>Will I see a difference in quality?</summary><div class="faq-body"><p>With High, hardly. Medium and Low reduce the resolution, which shows more on a TV than on a phone. <a href="guides/reduce-video-file-size-without-losing-quality.html">How to keep the quality</a></p></div></details><details class="faq"><summary>Is Kompresso free?</summary><div class="faq-body"><p>Yes, with a number of free compressions every day, and without ads or a watermark. Kompresso+ removes the limits and adds background processing and the faster FastTrack Engine. It’s available as a subscription or a one-time purchase.</p></div></details><details class="faq"><summary>Are my videos uploaded?</summary><div class="faq-body"><p>No. They’re compressed on your iPhone or iPad, so it works offline too.</p></div></details><details class="faq"><summary>Does the compressed video keep its date?</summary><div class="faq-body"><p>Yes. The recording date and other details are carried over, so it stays in its place in your library. That’s on by default, as Preserve Metadata in Settings.</p></div></details><details class="faq"><summary>Can I compress several videos at once?</summary><div class="faq-body"><p>Yes, with one setting for all or a different one for each. <a href="guides/batch-compress-videos-on-iphone.html">Compress many at once</a></p></div></details><details class="faq"><summary>Which iPhones and iPads does it work on?</summary><div class="faq-body"><p>Every iPhone and iPad with iOS 15 or iPadOS 15 or later. Background processing needs version 26.</p></div></details></div></div></section>
+<section aria-labelledby="cta-h"><div class="wrap"><div class="cta-band"><h2 id="cta-h">Make room for the next video</h2><p>Kompresso is free to download for iPhone and iPad.</p><a class="appstore-badge" href="https://apps.apple.com/app/video-compressor-kompresso/id6740043017" aria-label="Download Kompresso on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.543 12.735c-.024-2.29 1.87-3.39 1.955-3.443-1.066-1.558-2.724-1.771-3.312-1.795-1.41-.143-2.752.83-3.467.83-.714 0-1.816-.81-2.988-.787-1.537.023-2.955.894-3.746 2.27-1.597 2.767-.409 6.863 1.146 9.11.76 1.099 1.666 2.334 2.853 2.29 1.145-.046 1.577-.741 2.96-.741 1.383 0 1.772.741 2.983.718 1.232-.024 2.014-1.12 2.768-2.225.872-1.276 1.23-2.51 1.252-2.573-.027-.013-2.404-.922-2.428-3.657-.02-2.286 1.868-3.383 1.955-3.443zM15.283 5.813c.632-.767 1.058-1.834.942-2.895-.91.037-2.013.606-2.666 1.372-.586.68-1.098 1.765-.96 2.807 1.016.079 2.052-.517 2.684-1.284z"/></svg><span><span class="ab-small">Download on the</span><span class="ab-big">App Store</span></span></a></div></div></section>
+<script src="js/calculator.js" defer></script>
 </main>
-
-<!-- FOOTER -->
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="brand" href="/"><img src="assets/app-icon.png" alt="Kompresso app icon" width="34" height="34"> Kompresso</a>
-        <p class="muted" style="margin-top:12px">The fast, private, 100% offline video compressor for iPhone and iPad. Compress, convert and reclaim storage in a few taps.</p>
+        <a class="brand" href="./"><img src="assets/icon-64.png" alt="" width="34" height="34"> Kompresso</a>
+        <p class="muted">The video compressor for iPhone and iPad. Made by <a href="https://apps.apple.com/developer/baris-ulas-cukur/id1579769539">Baris Ulas Cukur</a>.</p>
       </div>
-      <div>
-        <h4>Product</h4>
-        <ul>
-          <li><a href="#features">Features</a></li>
-          <li><a href="#how">How it works</a></li>
-          <li><a href="#screenshots">Screenshots</a></li>
-          <li><a href="https://apps.apple.com/app/video-compressor-kompresso/id6740043017">Download</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Popular guides</h4>
-        <ul>
-          <li><a href="guides/how-to-compress-a-video-on-iphone.html">Compress a video on iPhone</a></li>
-          <li><a href="guides/compress-video-for-email-iphone.html">Compress for email</a></li>
-          <li><a href="guides/compress-video-for-whatsapp-iphone.html">Compress for WhatsApp</a></li>
-          <li><a href="guides/convert-video-to-mp4-iphone.html">Convert to MP4</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>More guides</h4>
-        <ul>
-          <li><a href="guides/compress-4k-video-on-iphone.html">Compress 4K video</a></li>
-          <li><a href="guides/reduce-video-file-size-without-losing-quality.html">Keep quality</a></li>
-          <li><a href="guides/free-up-iphone-storage-compress-videos.html">Free up storage</a></li>
-          <li><a href="guides/batch-compress-videos-on-iphone.html">Batch compress</a></li>
-          <li><a href="guides/imessage-video-size-limit-iphone.html">iMessage video limit</a></li>
-        </ul>
-      </div>
+      <div><h2>Kompresso</h2><ul>
+        <li><a href="./#features">Features</a></li>
+        <li><a href="video-size-calculator.html">Video size calculator</a></li>
+        <li><a href="https://apps.apple.com/app/video-compressor-kompresso/id6740043017">App Store</a></li>
+        <li><a href="mailto:kompresso@barisulas.app">Contact</a></li>
+      </ul></div>
+      <div><h2>Size limits</h2><ul><li><a href="guides/video-size-limits.html">Video size limits by app</a></li><li><a href="guides/compress-video-for-whatsapp-iphone.html">Compress for WhatsApp</a></li><li><a href="guides/compress-video-for-discord-iphone.html">Compress for Discord</a></li><li><a href="guides/compress-video-for-email-iphone.html">Compress for email</a></li><li><a href="guides/imessage-video-size-limit-iphone.html">iMessage video limit</a></li></ul></div>
+      <div><h2>Storage and quality</h2><ul><li><a href="guides/find-largest-videos-on-iphone.html">Find your largest videos</a></li><li><a href="guides/free-up-iphone-storage-compress-videos.html">Free up storage</a></li><li><a href="guides/iphone-video-size-per-minute.html">iPhone video size per minute</a></li><li><a href="guides/compress-4k-video-on-iphone.html">Compress 4K video</a></li><li><a href="guides/hevc-vs-h264.html">HEVC vs H.264</a></li></ul></div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 Kompresso · Made by Baris Ulas Cukur</span>
-      <span>Compress smarter. 100% offline. No ads.</span>
-    </div>
+    <div class="footer-bottom"><span>© 2026 Kompresso</span><span>iPhone, iPad and App Store are trademarks of Apple Inc.</span></div>
   </div>
 </footer>
-
 </body>
 </html>

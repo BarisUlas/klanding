@@ -1,0 +1,36 @@
+# Kompresso
+
+> Kompresso is a video compressor for iPhone and iPad (iOS 15 or later). It compresses videos on the device, shows the new size before it starts, sorts videos by file size and compresses many at once. Free with a daily number of compressions, no ads, no watermark. Kompresso+ (subscription or one-time purchase) removes the limits and adds background processing on iOS 26 and the FastTrack Engine.
+
+- App Store: https://apps.apple.com/app/video-compressor-kompresso/id6740043017
+- Developer: Baris Ulas Cukur
+- Rating: 4.7 from about 400 App Store ratings worldwide (December 2026)
+- Reviewed by Lifehacker: “This Free iPhone App Is an Easy Way to Compress Videos Offline” https://lifehacker.com/tech/this-free-iphone-app-easy-way-compress-videos-offline
+- Discussed on r/apple by its developer and users: https://www.reddit.com/r/apple/comments/1jnc5hs/i_built_a_highly_optimized_video_compressor_for/
+- Keeps the recording date and other metadata by default
+- Presets: High (same resolution, about 26% smaller for HEVC), Medium (720p), Low (480p)
+- One minute of 4K at 60 fps: about 400 MB before, 34 MB with Medium
+
+## Tools
+- [iPhone video size calculator](https://kompresso.app/video-size-calculator.html): size per minute, size after compressing, what fits where
+
+## Guides
+- [How to compress a video on iPhone](https://kompresso.app/guides/how-to-compress-a-video-on-iphone.html): Make an iPhone video smaller in three steps. See how small a minute of 4K or 1080p gets with each preset, and which one to pick. Works on iPhone and iPad.
+- [Video size limits for WhatsApp, Discord, email and Telegram](https://kompresso.app/guides/video-size-limits.html): The current maximum video size for WhatsApp (64–100 MB), Discord (20 MB), Gmail (25 MB), iCloud Mail and Telegram, with official sources.
+- [How big is one minute of iPhone video?](https://kompresso.app/guides/iphone-video-size-per-minute.html): How many MB one minute of iPhone video takes: 60 MB in 1080p at 30 fps, 170 MB in 4K at 30 fps, 400 MB in 4K at 60 fps. With sizes per hour and after compressing.
+- [How to find the largest videos on your iPhone](https://kompresso.app/guides/find-largest-videos-on-iphone.html): Sort the videos on your iPhone by file size, find the ones that take up the most space, and shrink them instead of deleting them.
+- [How to compress a video for WhatsApp on iPhone](https://kompresso.app/guides/compress-video-for-whatsapp-iphone.html): WhatsApp’s video limit is 64 MB on slow and 100 MB on fast connections, not 16 MB. See how many minutes fit, and how to compress a longer video on iPhone.
+- [How to compress a video for Discord on iPhone](https://kompresso.app/guides/compress-video-for-discord-iphone.html): Discord’s free upload limit is 20 MB since August 2026 (it was 10 MB). See how long a video can be and how to compress one on iPhone to fit, without Nitro.
+- [How to compress a video for email on iPhone](https://kompresso.app/guides/compress-video-for-email-iphone.html): Gmail allows 25 MB and iCloud Mail 20 MB, but encoding adds a third. Aim for 18 MB. See how long a video can be and how to compress one on iPhone.
+- [iMessage video size limit, and why your video won’t send](https://kompresso.app/guides/imessage-video-size-limit-iphone.html): Apple doesn’t publish an iMessage video limit, but large videos often stall, and MMS allows only 1 to 3 MB. How to make a video small enough to send.
+- [How to send a large video from iPhone](https://kompresso.app/guides/how-to-send-a-large-video-from-iphone.html): Video too large to send? Compress it, use AirDrop, share an iCloud link, use Mail Drop or send it as a document. Which way to pick, with the size limits.
+- [How to convert a video to MP4 on iPhone](https://kompresso.app/guides/convert-video-to-mp4-iphone.html): Convert an iPhone MOV or HEVC video to MP4 with H.264, so it plays on Windows, Android and older TVs. On the iPhone, without uploading it.
+- [HEVC or H.264: which one should you use?](https://kompresso.app/guides/hevc-vs-h264.html): HEVC (H.265) makes smaller files, H.264 plays everywhere. How much smaller, which devices play it, and which to choose when you compress an iPhone video.
+- [How to compress 4K video on iPhone](https://kompresso.app/guides/compress-4k-video-on-iphone.html): One minute of 4K at 60 fps takes 400 MB. Scale it to 1080p and it’s about 75 MB, or keep 4K and save a quarter. How to choose, on iPhone.
+- [How to reduce video size without losing quality](https://kompresso.app/guides/reduce-video-file-size-without-losing-quality.html): Can you compress a video without losing quality? Not entirely, but you can make the difference invisible. The settings that matter, in the right order.
+- [How to free up iPhone storage without deleting your videos](https://kompresso.app/guides/free-up-iphone-storage-compress-videos.html): Shrink your largest videos instead of deleting them. How much space you get back, how to compress many at once, and the step most people forget.
+- [How to compress multiple videos at once on iPhone](https://kompresso.app/guides/batch-compress-videos-on-iphone.html): Select several iPhone videos, use one setting for all or a different one for each, and compress them in one go, even in the background.
+- [How to compress videos in the background on iPhone](https://kompresso.app/guides/compress-video-in-background-iphone.html): From iOS 26, Kompresso can keep compressing while you use other apps, with the progress in the Dynamic Island. How to turn it on, and what to expect.
+- [How to compress a video on iPhone without an extra app](https://kompresso.app/guides/compress-video-on-iphone-without-app.html): How to make a video smaller with iMovie or the Shortcuts app, what they can’t do, and when a video compressor is worth it.
+- [How to make an iPhone screen recording smaller](https://kompresso.app/guides/compress-screen-recording-iphone.html): iPhone screen recordings can be huge for what they show. How to make one small enough for a bug report, a chat or an upload form, with the text still readable.
+- [Is there a HandBrake for iPhone?](https://kompresso.app/guides/handbrake-for-iphone.html): HandBrake runs on Mac, Windows and Linux, but there’s no version for iPhone or iPad. What to use instead, and when moving the video to a computer is worth it.

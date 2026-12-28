@@ -1,0 +1,388 @@
+/* Made by site/island.py from measurements of the real one. */
+.phone-top { container-type: inline-size; position: relative; justify-self: center; width: min(402px, 100% - 4px); }
+.phone-top .stage { position: relative; height: 25.6em; font-size: 10px; font-size: calc(100cqw / 40.2); }
+.phone-top .stage > * { position: absolute; }
+.phone-top .edge { inset: -2px; border: 2px solid var(--ink-3); border-bottom: 0; border-radius: 6.4em 6.4em 0 0; }
+.phone-top .edge, .phone-top .apps { -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent); }
+.phone-top .apps { inset: 0; padding: 7.9em 3.4em 0; margin: 0; gap: 2.2em 2.75em; align-content: start; }
+.phone-top .bar { color: var(--ink); opacity: 0; }
+.phone-top .time { left: 3.917em; top: 2.233em; line-height: 1; white-space: nowrap; font-family: -apple-system, "SF Pro Text", system-ui, sans-serif; }
+.phone-top .time span { display: block; font-size: 1.61em; line-height: 1.26; font-weight: 600; letter-spacing: -.0253em; }
+.phone-top .cell { left: 28.867em; top: 2.650em; width: 1.933em; height: 1.217em; }
+.phone-top .wifi { left: 31.458em; top: 2.600em; width: 1.725em; height: 1.267em; }
+.phone-top .battery { left: 33.725em; top: 2.650em; width: 2.667em; height: 1.250em; }
+.island { left: 50%; translate: -50% 0; background: #000; border-radius: 4.5em; overflow: hidden; width: 37.400em; height: 9.000em; top: 1.400em; }
+@supports (corner-shape: superellipse(1.2)) { .island { border-radius: 5.6em / 4.5em; corner-shape: superellipse(1.2); } }
+.island > * { position: absolute; }
+.island .large { left: 50%; top: 0; width: 37.4em; height: 9em; margin-left: -18.7em; transform-origin: 50% 0; }
+.island .large > * { position: absolute; }
+.island .large img { left: 3.15em; top: 2.62em; width: 3.8em; height: 3.8em; border-radius: .9em; }
+.island .large div { left: 8.77em; top: 3.72em; white-space: nowrap; font-family: -apple-system, "SF Pro Text", system-ui, sans-serif; }
+.island .large strong { display: block; color: #fff; font-size: 1.7em; font-weight: 500; line-height: 1.1935; letter-spacing: -.0253em; }
+.island .large div span { display: block; color: #57575a; font-size: 1.4em; line-height: 1.1935; letter-spacing: -.0107em; }
+.island .large .ring { left: 29.93em; top: 2.19em; width: 4.68em; height: 4.68em; }
+.island .mini { top: 50%; opacity: 0; }
+.island img.mini { left: .78em; width: 2.17em; height: 2.17em; margin-top: -1.085em; border-radius: .5em; transform-origin: -.73em 50%; }
+.island .ring.mini { right: .62em; width: 2.4em; height: 2.4em; margin-top: -1.2em; transform-origin: calc(100% + .67em) 50%; }
+.ring svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.ring circle, .ring path { fill: none; stroke: #fff; stroke-width: 4.8; stroke-linecap: round; stroke-linejoin: round; }
+.ring .track { stroke: #333; }
+.ring .run { stroke-dasharray: 25 100; transform: rotate(-90deg); transform-origin: center; }
+.ring.mini circle { stroke-width: 5.4; }
+.ring rect { fill: #fff; }
+.ring path { stroke-width: 3.5; }
+.ring.mini path { stroke-width: 3.7; }
+.ring .tick { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .phone-top .bar, .island, .island .large, .island .mini, .ring svg, .ring circle, .ring path { animation: 9.37s linear infinite; }
+  .phone-top .time { animation-name: isl-time; }
+  .phone-top .cell { animation-name: isl-cell; }
+  .phone-top .wifi { animation-name: isl-wifi; }
+  .phone-top .battery { animation-name: isl-battery; }
+  .island { animation-name: isl-pill; }
+  .island .large { animation-name: isl-large; }
+  .island img.mini { animation-name: isl-left; }
+  .island .ring.mini { animation-name: isl-right; }
+  .ring .track { animation-name: isl-track; }
+  .ring .run { animation-name: isl-run; }
+  .large .ring .run { animation-name: isl-run, isl-thin; }
+  .mini .run { animation-name: isl-run, isl-thin-mini; }
+  .ring .stop { animation-name: isl-stop; }
+  .ring .tick { animation-name: isl-tick; }
+  .ring path { animation-name: isl-draw; }
+}
+@keyframes isl-pill {
+  0% { width: 37.400em; height: 9.000em; top: 1.400em }
+  13.34% { width: 37.400em; height: 9.000em; top: 1.400em }
+  13.511% { width: 37.267em; height: 8.867em; top: 1.400em }
+  13.693% { width: 36.533em; height: 8.600em; top: 1.367em }
+  13.874% { width: 33.267em; height: 7.933em; top: 1.333em }
+  14.045% { width: 32.200em; height: 7.733em; top: 1.333em }
+  14.408% { width: 28.133em; height: 6.733em; top: 1.333em }
+  14.578% { width: 26.133em; height: 6.333em; top: 1.300em }
+  14.76% { width: 24.200em; height: 5.933em; top: 1.300em }
+  14.941% { width: 22.467em; height: 5.567em; top: 1.300em }
+  15.293% { width: 19.467em; height: 4.967em; top: 1.300em }
+  15.475% { width: 18.200em; height: 4.733em; top: 1.300em }
+  15.646% { width: 17.133em; height: 4.533em; top: 1.267em }
+  15.827% { width: 16.267em; height: 4.367em; top: 1.267em }
+  16.179% { width: 14.867em; height: 4.100em; top: 1.267em }
+  16.361% { width: 14.333em; height: 4.000em; top: 1.267em }
+  16.542% { width: 13.933em; height: 3.933em; top: 1.267em }
+  16.894% { width: 13.333em; height: 3.800em; top: 1.267em }
+  17.076% { width: 13.267em; height: 3.800em; top: 1.267em }
+  17.247% { width: 13.333em; height: 3.767em; top: 1.300em }
+  17.428% { width: 13.600em; height: 3.767em; top: 1.300em }
+  17.609% { width: 14.000em; height: 3.767em; top: 1.300em }
+  17.78% { width: 14.767em; height: 3.733em; top: 1.333em }
+  17.962% { width: 15.300em; height: 3.733em; top: 1.333em }
+  18.143% { width: 15.867em; height: 3.767em; top: 1.333em }
+  18.314% { width: 16.400em; height: 3.733em; top: 1.367em }
+  18.677% { width: 17.400em; height: 3.767em; top: 1.367em }
+  19.029% { width: 18.000em; height: 3.767em; top: 1.367em }
+  19.381% { width: 18.433em; height: 3.767em; top: 1.400em }
+  19.744% { width: 18.700em; height: 3.767em; top: 1.400em }
+  20.096% { width: 18.833em; height: 3.733em; top: 1.400em }
+  20.811% { width: 18.767em; height: 3.700em; top: 1.400em }
+  21.515% { width: 18.700em; height: 3.667em; top: 1.400em }
+  22.231% { width: 18.567em; height: 3.667em; top: 1.400em }
+  22.732% { width: 18.500em; height: 3.667em; top: 1.400em }
+  67.983% { width: 18.500em; height: 3.667em; top: 1.400em }
+  68.335% { width: 18.700em; height: 3.667em; top: 1.400em }
+  68.698% { width: 19.033em; height: 3.733em; top: 1.367em }
+  69.05% { width: 19.400em; height: 3.800em; top: 1.333em }
+  69.402% { width: 19.833em; height: 3.933em; top: 1.267em }
+  69.765% { width: 20.267em; height: 4.000em; top: 1.233em }
+  70.117% { width: 20.667em; height: 4.067em; top: 1.200em }
+  70.299% { width: 20.833em; height: 4.133em; top: 1.167em }
+  70.48% { width: 21.867em; height: 4.433em; top: 1.167em }
+  70.651% { width: 25.233em; height: 5.367em; top: 1.233em }
+  70.832% { width: 26.233em; height: 5.667em; top: 1.233em }
+  71.003% { width: 28.033em; height: 6.200em; top: 1.267em }
+  71.185% { width: 29.833em; height: 6.767em; top: 1.267em }
+  71.366% { width: 31.467em; height: 7.200em; top: 1.300em }
+  71.537% { width: 32.867em; height: 7.600em; top: 1.333em }
+  71.718% { width: 34.067em; height: 8.000em; top: 1.333em }
+  71.9% { width: 34.967em; height: 8.267em; top: 1.367em }
+  72.081% { width: 35.500em; height: 8.533em; top: 1.367em }
+  72.252% { width: 36.067em; height: 8.667em; top: 1.400em }
+  72.433% { width: 36.533em; height: 8.833em; top: 1.400em }
+  72.604% { width: 36.867em; height: 8.900em; top: 1.400em }
+  72.785% { width: 37.067em; height: 8.967em; top: 1.400em }
+  72.967% { width: 37.267em; height: 9.000em; top: 1.400em }
+  73.148% { width: 37.467em; height: 9.033em; top: 1.400em }
+  73.319% { width: 37.633em; height: 9.067em; top: 1.400em }
+  73.501% { width: 37.733em; height: 9.100em; top: 1.400em }
+  74.216% { width: 37.600em; height: 9.067em; top: 1.400em }
+  74.92% { width: 37.467em; height: 9.033em; top: 1.400em }
+  75.454% { width: 37.400em; height: 9.000em; top: 1.400em }
+  100% { width: 37.400em; height: 9.000em; top: 1.400em }
+}
+@keyframes isl-large {
+  0% { opacity: 1; filter: blur(0.00em); transform: none }
+  13.34% { opacity: 1; filter: blur(0.00em); transform: none }
+  13.693% { opacity: 1; filter: blur(0.00em); transform: scale(0.977) }
+  13.874% { opacity: 0.92; filter: blur(0.12em); transform: scale(0.889) }
+  14.045% { opacity: 0.75; filter: blur(0.22em); transform: scale(0.861) }
+  14.408% { opacity: 0.4; filter: blur(0.55em); transform: scale(0.752) }
+  14.76% { opacity: 0.16; filter: blur(0.75em); transform: scale(0.647) }
+  15.293% { opacity: 0.03; filter: blur(0.90em); transform: scale(0.520) }
+  15.475% { opacity: 0; filter: blur(0.80em); transform: scale(0.487) }
+  70.651% { opacity: 0; filter: blur(0.70em); transform: scale(0.675) }
+  70.832% { opacity: 0.1; filter: blur(0.65em); transform: scale(0.701) }
+  71.185% { opacity: 0.2; filter: blur(0.60em); transform: scale(0.798) }
+  71.537% { opacity: 0.35; filter: blur(0.50em); transform: scale(0.879) }
+  71.9% { opacity: 0.5; filter: blur(0.36em); transform: scale(0.935) }
+  72.252% { opacity: 0.65; filter: blur(0.26em); transform: scale(0.964) }
+  72.604% { opacity: 0.8; filter: blur(0.17em); transform: scale(0.986) }
+  72.967% { opacity: 0.92; filter: blur(0.10em); transform: scale(0.996) }
+  73.501% { opacity: 1; filter: blur(0.04em); transform: scale(1.009) }
+  74.034% { opacity: 1; filter: blur(0.00em); transform: scale(1.006) }
+  75.454% { opacity: 1; filter: blur(0.00em); transform: scale(1.000) }
+  100% { opacity: 1; filter: blur(0.00em); transform: none }
+}
+@keyframes isl-left {
+  0% { opacity: 0; filter: blur(0.50em); transform: none }
+  17.428% { opacity: 0; filter: blur(0.50em); transform: scaleX(0.735) }
+  17.78% { opacity: 0.04; filter: blur(0.50em); transform: scaleX(0.798) }
+  18.314% { opacity: 0.1; filter: blur(0.44em); transform: scaleX(0.886) }
+  18.847% { opacity: 0.2; filter: blur(0.36em); transform: scaleX(0.956) }
+  19.381% { opacity: 0.35; filter: blur(0.28em); transform: scaleX(0.996) }
+  19.744% { opacity: 0.5; filter: blur(0.22em); transform: scaleX(1.000) }
+  20.096% { opacity: 0.7; filter: blur(0.16em); transform: scaleX(1.000) }
+  20.448% { opacity: 0.85; filter: blur(0.10em); transform: scaleX(1.000) }
+  20.811% { opacity: 0.95; filter: blur(0.05em); transform: scaleX(1.000) }
+  21.345% { opacity: 1; filter: blur(0.00em); transform: scaleX(1.000) }
+  67.983% { opacity: 1; filter: blur(0.00em); transform: translateX(0.000em) scale(1.000) }
+  69.05% { opacity: 1; filter: blur(0.00em); transform: translateX(0.048em) scale(1.019) }
+  69.765% { opacity: 1; filter: blur(0.00em); transform: translateX(0.119em) scale(1.047) }
+  70.299% { opacity: 1; filter: blur(0.00em); transform: translateX(0.166em) scale(1.066) }
+  70.48% { opacity: 0.97; filter: blur(0.03em); transform: translateX(0.273em) scale(1.108) }
+  70.651% { opacity: 0.9; filter: blur(0.10em); transform: translateX(0.606em) scale(1.239) }
+  71.003% { opacity: 0.68; filter: blur(0.24em); transform: translateX(0.902em) scale(1.356) }
+  71.185% { opacity: 0.55; filter: blur(0.30em); transform: translateX(1.104em) scale(1.436) }
+  71.537% { opacity: 0.3; filter: blur(0.50em); transform: translateX(1.401em) scale(1.553) }
+  71.718% { opacity: 0.2; filter: blur(0.60em); transform: translateX(1.544em) scale(1.609) }
+  72.081% { opacity: 0; filter: blur(0.70em); transform: translateX(1.734em) scale(1.684) }
+  100% { opacity: 0; filter: blur(0.50em); transform: none }
+}
+@keyframes isl-right {
+  0% { opacity: 0; filter: blur(0.50em); transform: none }
+  17.428% { opacity: 0; filter: blur(0.50em); transform: scaleX(0.735) }
+  17.78% { opacity: 0.04; filter: blur(0.50em); transform: scaleX(0.798) }
+  18.314% { opacity: 0.1; filter: blur(0.44em); transform: scaleX(0.886) }
+  18.847% { opacity: 0.2; filter: blur(0.36em); transform: scaleX(0.956) }
+  19.381% { opacity: 0.35; filter: blur(0.28em); transform: scaleX(0.996) }
+  19.744% { opacity: 0.5; filter: blur(0.22em); transform: scaleX(1.000) }
+  20.096% { opacity: 0.7; filter: blur(0.16em); transform: scaleX(1.000) }
+  20.448% { opacity: 0.85; filter: blur(0.10em); transform: scaleX(1.000) }
+  20.811% { opacity: 0.95; filter: blur(0.05em); transform: scaleX(1.000) }
+  21.345% { opacity: 1; filter: blur(0.00em); transform: scaleX(1.000) }
+  67.983% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.000em) scale(1.000) }
+  69.05% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.048em) scale(1.019) }
+  69.765% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.119em) scale(1.047) }
+  70.299% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.166em) scale(1.066) }
+  70.48% { opacity: 0.97; filter: blur(0.03em); transform: translateX(-0.273em) scale(1.108) }
+  70.651% { opacity: 0.9; filter: blur(0.10em); transform: translateX(-0.606em) scale(1.239) }
+  71.003% { opacity: 0.68; filter: blur(0.24em); transform: translateX(-0.902em) scale(1.356) }
+  71.185% { opacity: 0.55; filter: blur(0.30em); transform: translateX(-1.104em) scale(1.436) }
+  71.537% { opacity: 0.3; filter: blur(0.50em); transform: translateX(-1.401em) scale(1.553) }
+  71.718% { opacity: 0.2; filter: blur(0.60em); transform: translateX(-1.544em) scale(1.609) }
+  72.081% { opacity: 0; filter: blur(0.70em); transform: translateX(-1.734em) scale(1.684) }
+  100% { opacity: 0; filter: blur(0.50em); transform: none }
+}
+@keyframes isl-time {
+  0% { opacity: 0; filter: blur(0.26em); transform: translateX(0.333em) }
+  14.408% { opacity: 0; filter: blur(0.26em); transform: translateX(0.333em) }
+  14.941% { opacity: 0.04; filter: blur(0.26em); transform: translateX(0.333em) }
+  15.293% { opacity: 0.1; filter: blur(0.24em); transform: translateX(0.800em) }
+  15.646% { opacity: 0.15; filter: blur(0.20em); transform: translateX(1.200em) }
+  15.827% { opacity: 0.25; filter: blur(0.17em); transform: translateX(1.400em) }
+  16.179% { opacity: 0.45; filter: blur(0.12em); transform: translateX(1.400em) }
+  16.361% { opacity: 0.55; filter: blur(0.11em); transform: translateX(1.450em) }
+  16.542% { opacity: 0.65; filter: blur(0.10em); transform: translateX(1.500em) }
+  16.894% { opacity: 0.75; filter: blur(0.07em); transform: translateX(1.467em) }
+  17.076% { opacity: 0.87; filter: blur(0.05em); transform: translateX(1.333em) }
+  17.247% { opacity: 0.909; filter: blur(0.04em); transform: translateX(1.233em) }
+  17.428% { opacity: 0.95; filter: blur(0.03em); transform: translateX(1.133em) }
+  17.609% { opacity: 0.976; filter: blur(0.02em); transform: translateX(1.000em) }
+  17.78% { opacity: 1; filter: blur(0.01em); transform: translateX(0.867em) }
+  17.962% { opacity: 1; filter: blur(0.00em); transform: translateX(0.733em) }
+  18.143% { opacity: 1; filter: blur(0.00em); transform: translateX(0.633em) }
+  18.314% { opacity: 1; filter: blur(0.00em); transform: translateX(0.533em) }
+  18.677% { opacity: 1; filter: blur(0.00em); transform: translateX(0.400em) }
+  19.029% { opacity: 1; filter: blur(0.00em); transform: translateX(0.267em) }
+  19.381% { opacity: 1; filter: blur(0.00em); transform: translateX(0.167em) }
+  19.744% { opacity: 1; filter: blur(0.00em); transform: translateX(0.100em) }
+  20.277% { opacity: 1; filter: blur(0.00em); transform: translateX(0.033em) }
+  20.811% { opacity: 1; filter: blur(0.00em); transform: translateX(0.000em) }
+  67.983% { opacity: 1; filter: blur(0.00em); transform: translateX(0.000em) }
+  68.335% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.033em) }
+  68.698% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.067em) }
+  69.05% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.200em) }
+  69.402% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.300em) }
+  69.765% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.400em) }
+  70.117% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.533em) }
+  70.299% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.600em) }
+  70.48% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.767em) }
+  70.651% { opacity: 0.95; filter: blur(0.03em); transform: translateX(-0.967em) }
+  70.832% { opacity: 0.85; filter: blur(0.08em); transform: translateX(-1.200em) }
+  71.003% { opacity: 0.6; filter: blur(0.13em); transform: translateX(-1.400em) }
+  71.185% { opacity: 0.4; filter: blur(0.20em); transform: translateX(-1.667em) }
+  71.366% { opacity: 0.25; filter: blur(0.25em); transform: translateX(-1.833em) }
+  71.547% { opacity: 0.1; filter: blur(0.30em); transform: translateX(-2.000em) }
+  71.718% { opacity: 0; filter: blur(0.30em); transform: translateX(-2.100em) }
+  100% { opacity: 0; filter: blur(0.26em); transform: translateX(0.333em) }
+}
+@keyframes isl-wifi {
+  0% { opacity: 0; filter: blur(0.26em); transform: translateX(1.533em) }
+  14.408% { opacity: 0; filter: blur(0.26em); transform: translateX(1.533em) }
+  14.941% { opacity: 0.04; filter: blur(0.26em); transform: translateX(1.533em) }
+  15.293% { opacity: 0.1; filter: blur(0.24em); transform: translateX(1.267em) }
+  15.646% { opacity: 0.15; filter: blur(0.20em); transform: translateX(0.800em) }
+  15.827% { opacity: 0.25; filter: blur(0.17em); transform: translateX(0.533em) }
+  16.179% { opacity: 0.45; filter: blur(0.12em); transform: translateX(0.433em) }
+  16.361% { opacity: 0.55; filter: blur(0.11em); transform: translateX(0.283em) }
+  16.542% { opacity: 0.65; filter: blur(0.10em); transform: translateX(0.133em) }
+  16.894% { opacity: 0.75; filter: blur(0.07em); transform: translateX(0.033em) }
+  17.076% { opacity: 0.87; filter: blur(0.05em); transform: translateX(0.000em) }
+  17.428% { opacity: 0.95; filter: blur(0.03em); transform: translateX(-0.044em) }
+  17.609% { opacity: 0.976; filter: blur(0.02em); transform: translateX(-0.067em) }
+  17.78% { opacity: 1; filter: blur(0.01em); transform: translateX(-0.077em) }
+  17.962% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.089em) }
+  18.143% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.100em) }
+  19.029% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.067em) }
+  19.744% { opacity: 1; filter: blur(0.00em); transform: translateX(-0.033em) }
+  20.811% { opacity: 1; filter: blur(0.00em); transform: translateX(0.000em) }
+  67.983% { opacity: 1; filter: blur(0.00em); transform: translateX(0.000em) }
+  68.335% { opacity: 1; filter: blur(0.00em); transform: translateX(0.033em) }
+  68.517% { opacity: 1; filter: blur(0.00em); transform: translateX(0.100em) }
+  68.869% { opacity: 1; filter: blur(0.00em); transform: translateX(0.200em) }
+  69.232% { opacity: 1; filter: blur(0.00em); transform: translateX(0.300em) }
+  69.402% { opacity: 1; filter: blur(0.00em); transform: translateX(0.367em) }
+  69.765% { opacity: 1; filter: blur(0.00em); transform: translateX(0.467em) }
+  70.117% { opacity: 1; filter: blur(0.00em); transform: translateX(0.567em) }
+  70.299% { opacity: 1; filter: blur(0.00em); transform: translateX(0.633em) }
+  70.48% { opacity: 1; filter: blur(0.00em); transform: translateX(0.800em) }
+  70.651% { opacity: 0.95; filter: blur(0.03em); transform: translateX(1.433em) }
+  70.832% { opacity: 0.85; filter: blur(0.08em); transform: translateX(1.967em) }
+  71.003% { opacity: 0.6; filter: blur(0.13em); transform: translateX(2.700em) }
+  71.185% { opacity: 0.4; filter: blur(0.20em); transform: translateX(3.167em) }
+  71.366% { opacity: 0.25; filter: blur(0.25em); transform: translateX(3.337em) }
+  71.547% { opacity: 0.1; filter: blur(0.30em); transform: translateX(3.507em) }
+  71.718% { opacity: 0; filter: blur(0.30em); transform: translateX(3.667em) }
+  100% { opacity: 0; filter: blur(0.26em); transform: translateX(1.533em) }
+}
+@keyframes isl-battery {
+  0% { opacity: 0; filter: blur(0.26em); transform: translateX(1.333em) }
+  14.408% { opacity: 0; filter: blur(0.26em); transform: translateX(1.333em) }
+  14.941% { opacity: 0.04; filter: blur(0.26em); transform: translateX(1.333em) }
+  15.293% { opacity: 0.1; filter: blur(0.24em); transform: translateX(1.100em) }
+  15.475% { opacity: 0.126; filter: blur(0.22em); transform: translateX(0.933em) }
+  15.646% { opacity: 0.15; filter: blur(0.20em); transform: translateX(0.800em) }
+  15.827% { opacity: 0.25; filter: blur(0.17em); transform: translateX(0.600em) }
+  16.179% { opacity: 0.45; filter: blur(0.12em); transform: translateX(0.500em) }
+  16.361% { opacity: 0.55; filter: blur(0.11em); transform: translateX(0.467em) }
+  16.542% { opacity: 0.65; filter: blur(0.10em); transform: translateX(0.333em) }
+  16.894% { opacity: 0.75; filter: blur(0.07em); transform: translateX(0.300em) }
+  17.076% { opacity: 0.87; filter: blur(0.05em); transform: translateX(0.267em) }
+  17.428% { opacity: 0.95; filter: blur(0.03em); transform: translateX(0.167em) }
+  17.78% { opacity: 1; filter: blur(0.01em); transform: translateX(0.100em) }
+  17.962% { opacity: 1; filter: blur(0.00em); transform: translateX(0.067em) }
+  18.143% { opacity: 1; filter: blur(0.00em); transform: translateX(0.033em) }
+  18.677% { opacity: 1; filter: blur(0.00em); transform: translateX(0.000em) }
+  20.811% { opacity: 1; filter: blur(0.00em); transform: translateX(0.000em) }
+  67.983% { opacity: 1; filter: blur(0.00em); transform: translateX(0.000em) }
+  68.335% { opacity: 1; filter: blur(0.00em); transform: translateX(0.067em) }
+  68.517% { opacity: 1; filter: blur(0.00em); transform: translateX(0.133em) }
+  68.698% { opacity: 1; filter: blur(0.00em); transform: translateX(0.167em) }
+  69.05% { opacity: 1; filter: blur(0.00em); transform: translateX(0.267em) }
+  69.402% { opacity: 1; filter: blur(0.00em); transform: translateX(0.333em) }
+  69.765% { opacity: 1; filter: blur(0.00em); transform: translateX(0.467em) }
+  70.117% { opacity: 1; filter: blur(0.00em); transform: translateX(0.533em) }
+  70.299% { opacity: 1; filter: blur(0.00em); transform: translateX(0.600em) }
+  70.48% { opacity: 1; filter: blur(0.00em); transform: translateX(0.700em) }
+  70.651% { opacity: 0.95; filter: blur(0.03em); transform: translateX(0.900em) }
+  70.832% { opacity: 0.85; filter: blur(0.08em); transform: translateX(1.067em) }
+  71.003% { opacity: 0.6; filter: blur(0.13em); transform: translateX(1.267em) }
+  71.185% { opacity: 0.4; filter: blur(0.20em); transform: translateX(1.333em) }
+  71.366% { opacity: 0.25; filter: blur(0.25em); transform: translateX(1.401em) }
+  71.547% { opacity: 0.1; filter: blur(0.30em); transform: translateX(1.469em) }
+  71.718% { opacity: 0; filter: blur(0.30em); transform: translateX(1.533em) }
+  100% { opacity: 0; filter: blur(0.26em); transform: translateX(1.333em) }
+}
+@keyframes isl-cell {
+  0% { opacity: 0; filter: blur(0.26em); transform: translateX(1.267em) }
+  14.408% { opacity: 0; filter: blur(0.26em); transform: translateX(1.267em) }
+  14.941% { opacity: 0.05; filter: blur(0.26em); transform: translateX(1.267em) }
+  15.293% { opacity: 0.15; filter: blur(0.24em); transform: translateX(1.000em) }
+  15.827% { opacity: 0.45; filter: blur(0.17em); transform: translateX(0.467em) }
+  16.179% { opacity: 0.6; filter: blur(0.12em); transform: translateX(0.200em) }
+  16.542% { opacity: 0.7; filter: blur(0.10em); transform: translateX(-0.033em) }
+  16.894% { opacity: 0.65; filter: blur(0.10em); transform: translateX(-0.055em) }
+  17.076% { opacity: 0.598; filter: blur(0.10em); transform: translateX(-0.067em) }
+  17.247% { opacity: 0.55; filter: blur(0.10em); transform: translateX(-0.067em) }
+  17.609% { opacity: 0.45; filter: blur(0.12em); transform: translateX(-0.067em) }
+  17.78% { opacity: 0.3; filter: blur(0.15em); transform: translateX(0.067em) }
+  18.143% { opacity: 0.2; filter: blur(0.18em); transform: translateX(0.200em) }
+  18.495% { opacity: 0.1; filter: blur(0.22em); transform: translateX(0.233em) }
+  18.847% { opacity: 0; filter: blur(0.26em); transform: translateX(0.267em) }
+  100% { opacity: 0; filter: blur(0.26em); transform: translateX(1.267em) }
+}
+@keyframes isl-track {
+  0% { opacity: 1 }
+  53.362% { opacity: 1 }
+  53.469% { opacity: 0 }
+  95.731% { opacity: 0 }
+  100% { opacity: 1 }
+}
+@keyframes isl-run {
+  0% { stroke-dasharray: .1 100; opacity: 0 }
+  1.067% { stroke-dasharray: 2 100; opacity: 1 }
+  53.362% { stroke-dasharray: 100 100; opacity: 1 }
+  95.731% { stroke-dasharray: 100 100; opacity: 1 }
+  99.36% { stroke-dasharray: 100 100; opacity: 0 }
+  100% { stroke-dasharray: 100 100; opacity: 0 }
+}
+@keyframes isl-thin {
+  0% { stroke-width: 4.8 }
+  57.951% { stroke-width: 4.8; animation-timing-function: ease-out }
+  60.619% { stroke-width: 2.8 }
+  100% { stroke-width: 2.8 }
+}
+@keyframes isl-thin-mini {
+  0% { stroke-width: 5.4 }
+  57.951% { stroke-width: 5.4; animation-timing-function: ease-out }
+  60.619% { stroke-width: 3.85 }
+  100% { stroke-width: 3.85 }
+}
+@keyframes isl-stop {
+  0% { opacity: 1; filter: blur(0) }
+  57.097% { opacity: 1; filter: blur(0) }
+  59.445% { opacity: 0; filter: blur(.5em) }
+  95.731% { opacity: 0; filter: blur(.5em) }
+  100% { opacity: 1; filter: blur(0) }
+}
+@keyframes isl-tick {
+  0% { opacity: 0; filter: blur(0.2em); transform: scale(0.9) }
+  57.097% { opacity: 0; filter: blur(0.2em); transform: scale(0.9) }
+  57.812% { opacity: 0.3; filter: blur(0.18em); transform: scale(0.94) }
+  58.346% { opacity: 0.6; filter: blur(0.16em); transform: scale(0.98) }
+  58.879% { opacity: 0.85; filter: blur(0.12em); transform: scale(1.03) }
+  59.765% { opacity: 1; filter: blur(0.05em); transform: scale(1.09) }
+  60.299% { opacity: 1; filter: blur(0.02em); transform: scale(1.08) }
+  61.366% { opacity: 1; filter: blur(0em); transform: scale(1.03) }
+  62.433% { opacity: 1; filter: blur(0em); transform: scale(1) }
+  95.731% { opacity: 1; filter: blur(0em); transform: scale(1) }
+  99.36% { opacity: 0; filter: blur(0.4em); transform: scale(1) }
+  100% { opacity: 0; filter: blur(0.4em); transform: scale(1) }
+}
+@keyframes isl-draw {
+  0% { stroke-dasharray: 1 100 }
+  57.097% { stroke-dasharray: 1 100 }
+  57.812% { stroke-dasharray: 12 100 }
+  58.346% { stroke-dasharray: 38 100 }
+  58.879% { stroke-dasharray: 62 100 }
+  59.765% { stroke-dasharray: 100 100 }
+  100% { stroke-dasharray: 100 100 }
+}

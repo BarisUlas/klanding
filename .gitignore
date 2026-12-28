@@ -6,3 +6,5 @@ appstore.html
 # Ignored so `git add -A` won't re-stage it and re-trigger the
 # "PAT without workflow scope" push rejection.
 .github/
+
+__pycache__/
