@@ -1,4 +1,4 @@
-// The same rule as site/facts.py: the bitrate goes down with the pixels, times 0.74, plus the sound.
+// Works out the sizes on this page.
 document.querySelectorAll('[data-calc]').forEach(form => {
   const audio = +form.dataset.audio, slider = +form.dataset.slider, limits = JSON.parse(form.dataset.limits), out = form.querySelector('[data-out]');
   const size = mb => mb >= 1000 ? (mb / 1000).toFixed(mb >= 10000 ? 0 : 1) + ' GB' : mb < 10 ? mb.toFixed(1) + ' MB' : Math.round(mb) + ' MB';

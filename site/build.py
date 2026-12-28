@@ -118,7 +118,7 @@ for g in G:
     page(f"guides/{g['slug']}.html", g["title"], g["desc"], body, ld, "article", [("Home", BASE + "/"), ("Guides", BASE + "/guides/"), (plain(g["short"]), url)])
     urls.append((url, TODAY))
 
-GROUPS = [("Start here", ["how-to-compress-a-video-on-iphone", "compress-video-on-iphone-without-app", "batch-compress-videos-on-iphone", "compress-video-in-background-iphone"]),
+GROUPS = [("Start here", ["how-to-compress-a-video-on-iphone", "compress-video-on-iphone-without-app", "batch-compress-videos-on-iphone", "compress-video-in-background-iphone", "compress-video-faster-iphone"]),
           ("Send a video", ["video-size-limits", "how-to-send-a-large-video-from-iphone", "compress-video-for-whatsapp-iphone", "compress-video-for-discord-iphone", "compress-video-for-email-iphone", "imessage-video-size-limit-iphone", "compress-screen-recording-iphone"]),
           ("Free up storage", ["find-largest-videos-on-iphone", "free-up-iphone-storage-compress-videos", "iphone-video-size-per-minute"]),
           ("Quality and formats", ["reduce-video-file-size-without-losing-quality", "compress-4k-video-on-iphone", "hevc-vs-h264", "convert-video-to-mp4-iphone", "handbrake-for-iphone"])]
@@ -146,9 +146,9 @@ def calc_rows(mb, h):
         v = after(mb, h, t); out.append(f'<div class="calc-row"><div class="calc-name"><strong>{name}</strong><span>{note}</span></div><div class="calc-bar"><i style="width:{max(2, v / mb * 100):.0f}%"></i></div><div class="calc-size"><strong>{v} MB</strong><span>{round((1 - v / mb) * 100)}% smaller</span></div></div>')
     return "".join(out)
 CALC = CALC.replace("{rows}", calc_rows(170, 2160))
-calc_faq = [("How accurate is the calculator?", "It uses the same rule as Kompresso: the bitrate goes down in step with the pixels, times 0.74 for the presets, plus 128 kbps for the sound. The originals are the sizes iPhones list for High Efficiency video. Real videos vary with what’s in them, and the app shows the estimate for your own video before you start."),
-            ("What if my iPhone records in H.264?", "If Settings › Camera › Formats is set to Most Compatible, the originals are larger than shown here. Kompresso then switches to HEVC and plans for another 30% less."),
-            ("Why is Medium smaller for 4K than for 1080p?", "Kompresso goes by how much data the original has for each pixel. 4K at 30 fps has less per pixel than 1080p at 30 fps, so its 720p version comes out smaller too.")]
+calc_faq = [("How accurate is the calculator?", "It’s a good estimate. Real videos vary a little with what’s in them, and the app shows the size for your own video before you start."),
+            ("What if my iPhone records in H.264?", "If Settings › Camera › Formats is set to Most Compatible, the originals are larger than shown here. Kompresso then saves even more, because it also switches to the more efficient format."),
+            ("Why is Medium smaller for 4K than for 1080p?", "Because 4K leaves more room to save. Scaled down to 720p, there’s simply more to take away.")]
 url = BASE + "/video-size-calculator.html"
 page("video-size-calculator.html", "Video Size Calculator for iPhone: MB per Minute", "Work out how big an iPhone video is in 4K or 1080p, how small it gets after compressing, and whether it fits WhatsApp, Discord or an email.",
      f'''<div class="wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> › <span>Video size calculator</span></nav><article class="article">
@@ -169,7 +169,7 @@ urls.insert(0, (url, TODAY))
 home_faq = [("How do I compress a video on iPhone?", 'Open Kompresso, choose the video, pick High, Medium or Low, and tap Compress. The new size is shown before you start. <a href="guides/how-to-compress-a-video-on-iphone.html">Step by step</a>'),
   ("How much smaller will my video get?", f'With High about 26%, in the same resolution. With Medium, which scales to 720p, a minute of 4K at 60 fps goes from about 400 MB to {after(400,2160,720)} MB. <a href="video-size-calculator.html">Work it out for your video</a>'),
   ("Will I see a difference in quality?", 'With High, hardly. Medium and Low reduce the resolution, which shows more on a TV than on a phone. <a href="guides/reduce-video-file-size-without-losing-quality.html">How to keep the quality</a>'),
-  ("Is Kompresso free?", "Yes, with a number of free compressions every day, and without ads or a watermark. Kompresso+ removes the limits and adds background processing and the faster FastTrack Engine. It’s available as a subscription or a one-time purchase."),
+  ("Is Kompresso free?", 'Yes, with a number of free compressions every day, and without ads or a watermark. Kompresso+ removes the limits and adds background processing and the faster <a href="guides/compress-video-faster-iphone.html">FastTrack Engine</a>. It’s available as a subscription or a one-time purchase.'),
   ("Are my videos uploaded?", "No. They’re compressed on your iPhone or iPad, so it works offline too."),
   ("Does the compressed video keep its date?", "Yes. The recording date and other details are carried over, so it stays in its place in your library. That’s on by default, as Preserve Metadata in Settings."),
   ("Can I compress several videos at once?", 'Yes, with one setting for all or a different one for each. <a href="guides/batch-compress-videos-on-iphone.html">Compress many at once</a>'),
@@ -179,7 +179,7 @@ F = [("Know the size first", "Every preset shows the new size and how much you s
      ("Many at once", "Drag across your library to select, then compress it all in one go.", '<rect x="3" y="7" width="12" height="13" rx="2"/><path d="M8 4h11a2 2 0 0 1 2 2v11"/>'),
      ("Full control when you want it", "Bitrate, resolution, frame rate, MP4, MOV or M4V, H.265 or H.264.", '<path d="M5 4v16M12 4v16M19 4v16M3 9h4M10 15h4M17 8h4"/>'),
      ("Stays on your device", "Your iPhone does the work. Nothing is uploaded, and it works offline.", '<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/>'),
-     ("Fast", "It uses the video hardware in your iPhone, with sharper scaling than the system’s.", '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>')]
+     ("Fast", "Made for iPhone from the ground up, so you spend less time waiting.", '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>')]
 SHOTS = [(1, "Kompresso’s settings for a 515 MB iPhone video, which will be 43 MB after compressing, 91% smaller"), (3, "The presets in Kompresso: High, Medium and Low Quality"), (4, "Advanced options: compression slider, H.265 or H.264, and resolution from 720p to 4K"),
          (2, "A finished compression: the video is 466.9 MB smaller, with buttons to share it or save it to Photos"), (5, "Thirteen videos set up at once with one preset"), (6, "Several videos being compressed one after another")]
 page("index.html", "Video Compressor for iPhone and iPad | Kompresso", "Make iPhone videos smaller in a few taps. Kompresso shows the new size first, sorts videos by size and compresses many at once. Free, no ads, no watermark.",
@@ -202,7 +202,7 @@ f'''<section class="hero" aria-labelledby="hero-h">
   <h2 id="sizes-h">How small will your video get?</h2>
   <p class="lead">Choose how it was recorded and how long it is.</p>
   {CALC}
-  <p class="muted small">Approximate, by Kompresso’s own rule. <a href="video-size-calculator.html">More about the numbers</a></p>
+  <p class="muted small">Approximate sizes. <a href="video-size-calculator.html">More about the numbers</a></p>
 </div></section>
 <section id="features" aria-labelledby="feat-h"><div class="wrap">
   <h2 id="feat-h" class="center">Simple to use, with everything you need</h2>
@@ -214,7 +214,17 @@ f'''<section class="hero" aria-labelledby="hero-h">
   <p><a href="guides/compress-video-in-background-iphone.html">How background processing works</a></p></div>
   {island.HTML}
 </div></section>
-<section id="how" aria-labelledby="how-h"><div class="wrap">
+<section id="fasttrack" aria-labelledby="ft-h"><div class="wrap bg-grid ft-grid">
+  <div><h2 id="ft-h">Even faster with FastTrack</h2>
+  <p class="lead">Kompresso+ comes with our fastest engine yet. Turn it on once, and your videos compress up to {FASTER}% faster.</p>
+  <p><a href="guides/compress-video-faster-iphone.html">How to compress videos faster</a></p></div>
+  <figure class="race">
+    <div class="lane"><div class="lane-top"><b>Compressing video</b><span class="ft-badge"><span>FASTTRACK</span></span><em>{FAST} s</em></div><div class="lane-bar"><i></i></div></div>
+    <div class="lane"><div class="lane-top"><b>Compressing video</b><span class="ft-badge plain">STANDARD</span><em>{NORMAL} s</em></div><div class="lane-bar"><i></i></div></div>
+    <figcaption>A 30-second video, kept in 4K, on an iPhone 16 Pro. Shown at actual speed.</figcaption>
+  </figure>
+</div></section>
+<section id="how" class="shots" aria-labelledby="how-h"><div class="wrap">
   <h2 id="how-h" class="center">Compress a video in three steps</h2>
   <div class="steps">
     <div class="step"><h3>Choose your video</h3><p>Pick one from Photos, or several at once.</p></div>
@@ -222,20 +232,20 @@ f'''<section class="hero" aria-labelledby="hero-h">
     <div class="step"><h3>Compress and share</h3><p>Save it to Photos or send it on. Delete the original if you want the space.</p></div>
   </div>
 </div></section>
-<section id="screenshots" class="shots" aria-labelledby="shots-h"><div class="wrap"><h2 id="shots-h" class="center">A look inside</h2>
+<section id="screenshots" aria-labelledby="shots-h"><div class="wrap"><h2 id="shots-h" class="center">A look inside</h2>
   <div class="shot-scroll" tabindex="0" role="region" aria-label="Screenshots">{"".join(f'<figure class="shot"><img src="assets/shot-{n}.webp" alt="{x}" width="488" height="1056" loading="lazy"></figure>' for n, x in SHOTS)}</div>
 </div></section>
-<section id="guides" aria-labelledby="guides-h"><div class="wrap"><h2 id="guides-h" class="center">Guides</h2>
+<section id="guides" class="shots" aria-labelledby="guides-h"><div class="wrap"><h2 id="guides-h" class="center">Guides</h2>
   <div class="grid cols-3">{cards(["how-to-compress-a-video-on-iphone", "video-size-limits", "find-largest-videos-on-iphone", "compress-video-for-whatsapp-iphone", "compress-video-for-discord-iphone", "compress-video-for-email-iphone", "free-up-iphone-storage-compress-videos", "compress-4k-video-on-iphone", "iphone-video-size-per-minute"], "guides/")}</div>
   <p class="center more"><a class="btn btn-ghost" href="guides/">All guides</a></p>
 </div></section>
-<section id="faq" class="shots" aria-labelledby="faq-h"><div class="wrap"><h2 id="faq-h" class="center">Questions and answers</h2>{faqs(home_faq)}</div></section>
+<section id="faq" aria-labelledby="faq-h"><div class="wrap"><h2 id="faq-h" class="center">Questions and answers</h2>{faqs(home_faq)}</div></section>
 <section aria-labelledby="cta-h"><div class="wrap"><div class="cta-band"><h2 id="cta-h">Make room for the next video</h2><p>Kompresso is free to download for iPhone and iPad.</p>{BADGE}</div></div></section>
-<script src="js/calculator.js" defer></script>''',
+<script src="js/calculator.js" defer></script><script src="js/home.js" defer></script>''',
 [{"@type": "WebSite", "@id": BASE + "/#site", "name": "Kompresso", "url": BASE + "/", "inLanguage": "en", "publisher": {"@id": BASE + "/#org"}}, ORG,
  {"@type": "MobileApplication", "@id": BASE + "/#app", "name": "Kompresso", "alternateName": "Video Compressor - Kompresso", "operatingSystem": "iOS 15.0 or later, iPadOS 15.0 or later", "applicationCategory": "MultimediaApplication", "url": BASE + "/", "downloadUrl": APP, "installUrl": APP, "image": BASE + "/assets/icon-512.png", "screenshot": [f"{BASE}/assets/shot-{n}.webp" for n, _ in SHOTS],
   "description": "A video compressor for iPhone and iPad that shows the new size before it starts, sorts videos by file size and compresses many at once, on the device.",
-  "featureList": ["Presets for high, medium and low quality", "Bitrate, resolution, frame rate, format and codec settings", "H.265 (HEVC) and H.264", "MP4, MOV and M4V", "Batch compression", "Sort videos by file size", "Background processing on iOS 26 (Kompresso+)", "Works offline"],
+  "featureList": ["Presets for high, medium and low quality", "Bitrate, resolution, frame rate, format and codec settings", "H.265 (HEVC) and H.264", "MP4, MOV and M4V", "Batch compression", "Sort videos by file size", "Background processing on iOS 26 (Kompresso+)", "FastTrack engine for faster compression (Kompresso+)", "Works offline"],
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": IG, "publisher": {"@id": BASE + "/#org"}, "sameAs": [APP], "subjectOf": {"@type": "Article", "headline": PRESS[0][1].strip("“”"), "url": PRESS[0][2], "publisher": {"@type": "Organization", "name": PRESS[0][0]}}}, faq_ld(home_faq)])
 urls.insert(0, (BASE + "/", TODAY))
 

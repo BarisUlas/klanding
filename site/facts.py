@@ -23,6 +23,10 @@ def after(mb, source, target):
     """MB a minute after compressing: Kompresso's own rule, bitrate in step with the pixels."""
     return round((mb - AUDIO) * (target / source) ** 2 * SLIDER + AUDIO)
 
+# The race on the home page: seconds with and without FastTrack, for a 30-second 4K video on an iPhone 16 Pro.
+FAST, NORMAL = 6.2, 10.4
+FASTER = 65   # percent, as the app and the App Store say; the race: 10.4 / 6.2 is 68% faster
+
 # What to aim for, in MB. Email: servers count the encoded message, about a third more than the file.
 WHATSAPP, DISCORD, EMAIL = 64, 20, 18
 

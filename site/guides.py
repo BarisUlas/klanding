@@ -19,7 +19,7 @@ def FITS(limit):
     return table(["Recorded in", "High", "Medium (720p)", "Low (480p)"],
         [(n, fits(limit, after(mb,h,h)), fits(limit, after(mb,h,720)), fits(limit, after(mb,h,480))) for n, h, mb in SOURCES],
         f"Longest video that stays under {limit} MB, by preset")
-HOW = "These figures use Kompresso’s own bitrate rule and the sizes iPhones list in Settings › Camera › Record Video. Real videos vary a little. The <a href=\"../video-size-calculator.html\">calculator</a> works it out for yours."
+HOW = "These are estimates, based on the sizes iPhones list in Settings › Camera › Record Video. Real videos vary a little. The <a href=\"../video-size-calculator.html\">calculator</a> works it out for yours."
 WA = "https://faq.whatsapp.com/453914586839706"; WA2 = "https://faq.whatsapp.com/823886715479103"
 DC = "https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ"
 GM = "https://support.google.com/mail/answer/6584"; IC = "https://support.apple.com/en-us/102198"; TG = "https://telegram.org/faq"
@@ -263,7 +263,7 @@ guide("hevc-vs-h264", published=TODAY,
  body="<h2>The differences at a glance</h2>" + table(["", "HEVC (H.265)", "H.264"], [
    ("Size at the same quality", "Up to about half", "Larger"), ("Introduced", "2013, on iPhones since iOS 11", "2003"), ("Plays on", "Recent Apple, Android and Windows devices, most TVs since about 2016", "Practically every device and browser"),
    ("HDR", "Yes", "Not on iPhone videos"), ("In Kompresso", "Efficient", "Universal")])
- + "<h2>How much smaller is HEVC really?</h2><p>Up to half is the usual claim, and it depends on the video. Kompresso stays on the careful side: when it turns an H.264 video into HEVC, it plans for 30% less data on top of the preset. With High, a 100 MB H.264 video comes out at about 52 MB. The same preset takes a video that’s already in HEVC from 100 to about 74 MB.</p>"
+ + "<h2>How much smaller is HEVC really?</h2><p>Up to half is the usual claim, and it depends on the video. With Kompresso’s High preset, a 100 MB H.264 video comes out at about 52 MB. The same preset takes a video that’s already in HEVC from 100 to about 74 MB.</p>"
  + "<h2>Which codec is my video in?</h2><p>Open it in Photos and swipe up. The details show HEVC or H.264 beside the resolution. New iPhone videos are in HEVC unless Settings › Camera › Formats is set to Most Compatible.</p>"
  + "<h2>When H.264 is the better choice</h2>" + ul("The video won’t play on a Windows PC, or has sound but no picture.", "You upload it to a website that rejects HEVC.", "You don’t know what the other person will watch it on."),
  faq=[("Are HEVC and H.265 the same?", "Yes. HEVC is the name and H.265 the number of the same standard."),
@@ -283,7 +283,7 @@ guide("compress-4k-video-on-iphone",
    ("Choose the video in Kompresso", "Sort by File Size to see the largest ones first."),
    ("Pick High or Medium, or set 1080p", "High stays in 4K and Medium goes to 720p. For 1080p, open Advanced Options and choose Full HD."),
    ("Compress and compare", "Play the result before you delete the original."))
- + "<h2>Does it still look good?</h2><p>We measured it with VMAF, a score from 0 to 100 that Netflix developed to predict how good a video looks to people. In our tests in December 2026, a 4K video compressed with High scored 94 to 95. Scaled to 1080p and watched full screen in 4K, it was 85 with Kompresso’s scaling, against 78 with the system’s at the same file size.</p>"
+ + "<h2>Does it still look good?</h2><p>Yes. With High you’ll hardly see a difference, even on a TV. In 1080p a 4K video still looks sharp on a phone or a laptop.</p>"
  + "<p>In short: for a TV, stay in 4K. For phones and sharing, 1080p is enough.</p>",
  faq=[("Is it better to lower the resolution or the bitrate?", "For a small saving, the bitrate. To make a 4K video much smaller, the resolution: a clean 1080p picture looks better than a 4K one with too little data."),
       ("Does Kompresso keep HDR?", "Yes, with H.265. With H.264 the colors are converted to standard range, so they look right on every screen.")],
@@ -307,7 +307,7 @@ guide("reduce-video-file-size-without-losing-quality",
    ("Still too large? Open Advanced Options", "Lower the frame rate to 30 fps if nothing moves fast."),
    ("Then the resolution", "From 4K to 1080p is the step you’re least likely to notice."),
    ("Lower the slider last", "Too little data makes blocks and smears, and those are more visible than a lower resolution."))
- + "<h2>What our tests show</h2><p>VMAF rates how close a video looks to its original, from 0 to 100. In our tests in December 2026, a 4K video compressed with High scored 94 to 95, which most people can’t tell from the original. When it makes a video smaller, Kompresso uses its own sharper scaling: from 1080p to 720p it scored 95, against 90 with the system’s at the same file size.</p>"
+ + "<h2>See it for yourself</h2><p>Compress one video with High and play both versions side by side. If you can’t tell them apart, you’ve found your setting. If you want an even smaller file, go one step down.</p>"
  + "<h2>What to avoid</h2>" + ul("Compressing the same video again and again. Each time costs quality, so always start from the original.", "Making a video larger than it was, from 1080p to 4K. It adds size, not detail."),
  faq=[("Is there lossless video compression on iPhone?", "Not in a useful way. Lossless video files are larger than what your iPhone records, not smaller."),
       ("Why does a compressed video look blocky?", "It doesn’t have enough data for its resolution. Use a higher compression setting, or a lower resolution.")],
@@ -350,7 +350,7 @@ guide("batch-compress-videos-on-iphone",
  + "<h2>Tips for large batches</h2>" + ul("Plug the iPhone in and take it out of a thick case. A hot iPhone compresses more slowly.", "Make sure there’s room for the new files. Kompresso warns you if there isn’t.", "If one video fails, the others are still saved, and you can try that one again."),
  faq=[("How many videos can I compress at once?", "With Kompresso+ as many as you like. The free version handles a few per batch."),
       ("Can each video have its own settings?", "Yes. Switch from the unified to the individual mode and swipe through the videos.")],
- related=["compress-video-in-background-iphone", "find-largest-videos-on-iphone", "free-up-iphone-storage-compress-videos", "how-to-compress-a-video-on-iphone"])
+ related=["compress-video-in-background-iphone", "compress-video-faster-iphone", "find-largest-videos-on-iphone", "free-up-iphone-storage-compress-videos", "how-to-compress-a-video-on-iphone"])
 
 guide("compress-video-in-background-iphone", published=TODAY,
  title="Compress Videos in the Background on iPhone (iOS 26)", tag="iOS 26", short="Compress in the background",
@@ -371,7 +371,7 @@ guide("compress-video-in-background-iphone", published=TODAY,
    "Without it, a compression only survives a short trip out of the app, about 30 seconds."),
  faq=[("Does it work with the screen locked?", "Yes. The progress shows on the Lock Screen."),
       ("Which iPhones support it?", "Every iPhone that runs iOS 26. On models without a Dynamic Island the Live Activity is on the Lock Screen.")],
- related=["batch-compress-videos-on-iphone", "how-to-compress-a-video-on-iphone", "free-up-iphone-storage-compress-videos", "compress-4k-video-on-iphone"])
+ related=["batch-compress-videos-on-iphone", "compress-video-faster-iphone", "how-to-compress-a-video-on-iphone", "free-up-iphone-storage-compress-videos"])
 
 guide("compress-video-on-iphone-without-app", published=TODAY,
  title="Compress a Video on iPhone Without an Extra App (2 Ways)", tag="Built in", short="Without an extra app",
@@ -433,3 +433,22 @@ guide("handbrake-for-iphone", published=TODAY,
       ("Can I use my HandBrake presets on iPhone?", "No. But you can set the same basics by hand: resolution, frame rate, codec and format.")],
  sources=[("HandBrake", HB)],
  related=["how-to-compress-a-video-on-iphone", "hevc-vs-h264", "convert-video-to-mp4-iphone", "batch-compress-videos-on-iphone"])
+
+guide("compress-video-faster-iphone", published=TODAY,
+ title="How to Compress Videos Faster on iPhone", tag="Speed", short="Compress videos faster",
+ desc=f"Four simple ways to compress videos faster on iPhone: FastTrack, which is up to {FASTER}% faster, the right resolution, a cool phone, and compressing in the background.",
+ card="Four simple ways to spend less time waiting.",
+ h1="How to compress videos faster on iPhone",
+ lead="A long video can take a while. These four things make the biggest difference.",
+ quick=f"Turn on <strong>FastTrack</strong> in {A} to compress up to {FASTER}% faster, choose 1080p instead of 4K if you don’t need the full resolution, and keep your iPhone cool.",
+ body="<h2>Four ways to save time</h2>" + steps(
+   ("Turn on FastTrack", "Open Settings › Kompresso+ Features in Kompresso and turn on FastTrack Engine. You only do it once. You’ll notice it most when a video keeps its resolution."),
+   ("Choose a lower resolution", "1080p is done much sooner than 4K, and still looks great on a phone."),
+   ("Keep your iPhone cool", "A hot iPhone slows down. Take it out of a thick case for a large batch, and keep it out of the sun."),
+   ("Compress many videos in one go", "Select them all and start once, instead of waiting for each one."))
+ + f"<h2>How much faster is FastTrack?</h2><p>Up to {FASTER}% faster. On an iPhone 16 Pro, a 30-second video kept in 4K was ready in {FAST} seconds with FastTrack, and in {NORMAL} seconds without it. It’s part of Kompresso+.</p>"
+ + '<h2>Or don’t wait at all</h2><p>With Kompresso+ on iOS 26, your videos keep compressing <a href="compress-video-in-background-iphone.html">in the background</a> while you use other apps.</p>',
+ faq=[("Does FastTrack reduce the quality?", "You won’t notice a difference. The files are the same size, too."),
+      ("Is a larger file slower to compress?", "Not necessarily. A long video usually takes longer than a short one, even if the short one is a larger file."),
+      ("Is FastTrack on by default?", "No. You turn it on once, and it’s used from then on.")],
+ related=["compress-video-in-background-iphone", "batch-compress-videos-on-iphone", "compress-4k-video-on-iphone", "how-to-compress-a-video-on-iphone"])
